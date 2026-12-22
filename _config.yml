@@ -32,6 +32,7 @@ navigation:                # accepts {file, title, url, icon, sidebaricon}
   - {title: "Activities", file: "activities.md"}
   - {title: "News", file: "news.md"}
   - {title: "Hobbies", file: "hobbies.md"}
+  - {title: "LingualWell AI", url: "/lingualwell/"}
   
 
 
