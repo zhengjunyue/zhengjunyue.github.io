@@ -186,3 +186,24 @@ figure:last-child a { aspect-ratio: auto }
   .gallery a { aspect-ratio: auto }
   .flagship img { margin-bottom: 1.2rem }
 }
+
+.focus { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7% }
+.focus h3 { margin: 1.15rem 0 .65rem; font-size: clamp(1.7rem, 2.45vw, 2.45rem) }
+.focus p + p { margin-top: .9rem }
+.focus a { font-weight: 650; color: var(--teal) }
+.focus a:hover { color: var(--ink) }
+#education .feature { margin-top: 2rem; padding-top: 0; border-top: 0 }
+.gallery-intro { margin-top: 2.25rem; max-width: 60em }
+.gallery-intro + .gallery { margin-top: 1.3rem }
+@media (min-width: 761px) and (max-width: 1060px) {
+  header { gap: 1.6vw }
+  header .brand { width: 18vw }
+  nav { gap: 1.8vw; font-size: .94rem }
+  .outline { font-size: .9rem; padding-inline: .95em }
+}
+@media (max-width: 760px) {
+  .focus { grid-template-columns: 100%; gap: 2.5rem }
+  .focus h3 { margin-top: .7rem }
+  nav { font-size: clamp(.8rem, 3.8vw, .98rem) }
+  #education .feature { margin-top: 1.5rem }
+}
