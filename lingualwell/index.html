@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>LingualWell AI — Assistive speech and language technology</title>
-  <meta name="description" content="Explore Speech Therapist Agent, LingualWell AI’s flagship research prototype for therapist-guided speech and language practice between sessions.">
+  <meta name="description" content="Explore Speech Therapist Agent, LingualWell AI’s flagship prototype connecting hospital speech therapy, home practice and follow-up visits.">
   <meta name="theme-color" content="#fcfaf4">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="site.css?v=practice">
 </head>
 <body id="top">
   <svg width="0" height="0" class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -33,8 +33,8 @@
     <section class="hero wrap" aria-labelledby="headline">
       <div>
         <h1 id="headline">Assistive speech<br>and language<br><em>technology.</em></h1>
-        <p>We’re developing Speech Therapist Agent to help people practise everyday communication between sessions with a speech and language therapist.</p>
-        <a class="button solid" href="#projects">Explore the prototype <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <p>Speech Therapist Agent connects the goals people set with their hospital therapist to the conversations they want to have at home.</p>
+        <a class="button solid" href="#projects">See how it works <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
       <img class="conversation" src="conversation.svg" width="650" height="570" alt="Two faces in profile connected by a sound wave">
     </section>
@@ -42,60 +42,55 @@
     <section class="wrap section" id="projects" aria-labelledby="project-title">
       <h2 id="project-title"><svg class="spark" aria-hidden="true"><use href="#spark"/></svg>Speech Therapist Agent</h2>
       <article class="flagship" id="agent">
-        <img src="agent.svg" width="640" height="300" alt="">
         <div>
-          <p class="label">Flagship research prototype</p>
+          <img src="agent.svg" width="640" height="300" alt="">
+          <p class="label">Hospital collaboration</p>
+          <p>Our founder, Dr. Zhengjun Yue, works with hospitals in China on speech and communication difficulties. We invite speech therapists and rehabilitation teams to help shape the exercises, the cues people hear at home and the recordings worth reviewing at the next visit.</p>
+          <a class="link" href="mailto:zhengjunyue@cuhk.edu.cn?subject=Speech%20Therapist%20Agent%20hospital%20walkthrough">Arrange a walkthrough for your team <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div>
+          <p class="label">How we envision a session</p>
           <h3>“Could I have some water?”</h3>
-          <p>One person knows the words but finds it hard to say them clearly. Another can say each sound but struggles to find the word “water”. How should a practice tool respond?</p>
-          <p>In our proposed design, the therapist chooses a goal and a cue. A speaker with dysarthria might try the phrase at a slower pace. Someone with aphasia might use a clue about what goes in a glass. With permission, the therapist could listen to both attempts and decide what to try next.</p>
-          <details>
-            <summary><span class="closed">What we’re testing</span><span class="open">Hide details</span></summary>
-            <p>Can a therapist tell whether a word was missing or the software simply missed it? We want to test whether replaying a short recording alongside the transcript makes that distinction easier.</p>
-            <p>Our work draws on Dr. Yue’s research with hospitals in China and explores the needs of children and adults. The prototype is for research only and has not been validated for diagnosis or treatment.</p>
-          </details>
-          <a class="link" href="mailto:zhengjunyue@cuhk.edu.cn?subject=Speech%20Therapist%20Agent">Discuss a research collaboration <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <p><strong>At the hospital.</strong> A patient chooses an everyday request with their speech and language therapist. The therapist selects the phrase, decides what to listen for and chooses which hints the agent may offer.</p>
+          <p><strong>At home.</strong> The person tries the phrase unaided. For someone with dysarthria, the agent might offer a slower model to follow. For someone with aphasia searching for “water”, it could ask, “What do you drink when you’re thirsty?” The speaker can try again or skip the cue.</p>
+          <p><strong>At the next visit.</strong> With the speaker’s permission, the therapist can replay the two attempts, see which hint was used and correct a missed word in the transcript. Together they choose the next phrase.</p>
+          <p class="status">This prototype is in development. It has not been validated for diagnosis or treatment.</p>
         </div>
       </article>
-      <h2 class="related">Related research and education</h2>
-      <div class="projects">
-        <article>
-          <img src="nativecoach.svg" width="640" height="300" alt="">
-          <p class="label">Education</p>
-          <h3>NativeCoach</h3>
-          <p>What changes between “ship” and “sheep”? Our multilingual prototype pairs speech analysis with a 3D illustration of the tongue, lips and jaw. Dutch support is in development.</p>
-          <details>
-            <summary><span class="closed">Project details</span><span class="open">Hide details</span></summary>
-            <p>We use vowel resonances and timing to suggest what to try next. The model illustrates a possible movement. A microphone cannot measure a learner’s tongue position directly.</p>
-            <a href="pronunciation.webp" aria-label="View a larger image of the NativeCoach articulation demo"><img class="demo" src="pronunciation.webp" width="1085" height="725" alt="NativeCoach prototype showing a cutaway of the mouth with controls for tongue position, lips and jaw" loading="lazy"></a>
-            <p>We want to learn whether hearing an example in your own voice, with your permission, makes it easier to apply a cue to a new word.</p>
-            <a class="link" href="mailto:zhengjunyue@cuhk.edu.cn?subject=LingualWell%20AI%20%E2%80%94%20NativeCoach%20demo">Request a demo <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
-          </details>
-        </article>
-        <article id="sylva">
-          <img src="semantic-tree.svg" width="640" height="300" alt="Illustration of the Semantic Tree linking words to actions and people">
-          <p class="label">Aphasia research</p>
+      <article class="feature" id="sylva">
+        <div>
+          <p class="label">One application in post-stroke aphasia</p>
           <h3>SYLVA <span lang="zh-Hans">森语</span></h3>
-          <p>After a stroke, finding a word or connecting it to a sentence can be difficult. SYLVA explores how word-finding cues could inform the Speech Therapist Agent for people with post-stroke aphasia.</p>
+          <p>What’s happening in the picture? A person might say “she … plate” and pause. SYLVA gives them time to finish. It keeps the pauses and looks at the words for the person, the action and the object.</p>
+          <p>If “washing” is hard to find, a therapist could choose a prompt such as “What is she doing with the plate?” The speaker would see a short practice summary. The therapist could review the recording and see where a cue helped.</p>
           <details>
-            <summary><span class="closed">Project details</span><span class="open">Hide details</span></summary>
-            <p>SYLVA stands for SYmbolic-neural Language &amp; Verb-Argument Agent. It preserves hesitations and pauses as someone describes a picture, then analyses who did what to whom. We are investigating whether it can estimate 27 features of connected speech on the APROCSA scale with limited expert-labelled data.</p>
-            <p>The design includes separate reports for the speaker and clinician. It can suggest Semantic Feature Analysis (SFA) or Verb Network Strengthening Treatment (VNeST) exercises for review, gradually offer more cues and show patterns across sessions in a Semantic Tree.</p>
-            <p>This research prototype has not been validated for diagnosis or treatment.</p>
-            <a class="link" href="mailto:zhengjunyue@cuhk.edu.cn?subject=SYLVA%20research">Discuss SYLVA research <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <summary><span class="closed">Exercises and the Semantic Tree</span><span class="open">Hide details</span></summary>
+            <p>SYLVA stands for SYmbolic-neural Language &amp; Verb-Argument Agent. The design includes Semantic Feature Analysis for finding words and Verb Network Strengthening Treatment for linking verbs to people and objects. A Semantic Tree would show which words needed help across sessions.</p>
+            <p>We are evaluating whether the prototype can estimate 27 features of connected speech on the APROCSA scale. These estimates need independent validation.</p>
           </details>
-        </article>
-        <article id="speech-evidence">
-          <img src="speech-evidence.svg" width="640" height="300" alt="Illustration of two speech samples with different segments highlighted for review" loading="lazy">
-          <p class="label">Audio model evaluation</p>
-          <h3>Listening for differences</h3>
-          <p>Two speakers with aphasia can receive the same overall rating but struggle with different aspects of speech. Can an audio model hear the difference and point to the words or pauses that explain it?</p>
-          <details>
-            <summary><span class="closed">Project details</span><span class="open">Hide details</span></summary>
-            <p>We compare models with expert ratings of recorded interviews. We check the passages each model cites against the speaker’s words and the surrounding conversation. This helps distinguish a transcription mistake from a misinterpretation.</p>
-            <p>In early experiments, lower average training error coincided with more underestimation of severe difficulties. Our next tests will use previously unseen speakers to check errors on each feature, the relative severity across speakers and how often the model misses high ratings.</p>
-            <a class="link" href="mailto:zhengjunyue@cuhk.edu.cn?subject=Aphasia%20model%20evaluation">Discuss model evaluation <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <details id="speech-evidence">
+            <summary><span class="closed">How we check the audio</span><span class="open">Hide details</span></summary>
+            <p>Did the speaker leave out a verb, or did the software miss it? We compare model explanations with interviews and expert ratings. Early tests showed that average training error could fall even as the model more often underestimated severe difficulties. We plan to test each feature with new speakers.</p>
           </details>
-        </article>
+          <a class="link" href="mailto:zhengjunyue@cuhk.edu.cn?subject=SYLVA">Discuss SYLVA <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <a class="screen" href="sylva-picture.webp"><img src="sylva-picture.webp" width="1188" height="1400" alt="SYLVA asks the speaker to describe a person washing a plate. It gives the speaker time to pause and accepts speech or text." loading="lazy"></a>
+      </article>
+      <article class="feature" id="nativecoach">
+        <img src="native-context.webp" width="557" height="372" alt="Illustration of a language learner practising for everyday conversations in a café" loading="lazy">
+        <div>
+          <p class="label">Language education</p>
+          <h3>NativeCoach</h3>
+          <p>How does “ship” become “sheep”? Learners can compare their vowel with an example, see a possible tongue movement and try the sound in a new word. The 3D model illustrates a movement that could produce the sound. A microphone cannot measure tongue position directly.</p>
+          <p>These prototype screens show English practice. We’re developing Dutch exercises and exploring optional playback in the learner’s own voice with their permission.</p>
+          <a class="link" href="mailto:zhengjunyue@cuhk.edu.cn?subject=NativeCoach%20demo">Request a NativeCoach demo <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </article>
+      <div class="gallery" aria-label="NativeCoach prototype screens">
+        <figure><a href="native-acoustics.webp"><img src="native-acoustics.webp" width="1053" height="811" loading="lazy" alt="Vowel chart and measured sound properties"></a><figcaption>Compare two vowels on a sound chart.</figcaption></figure>
+        <figure><a href="pronunciation.webp"><img src="pronunciation.webp" width="1085" height="725" loading="lazy" alt="Cutaway view of tongue, lips and jaw in the 3D model"></a><figcaption>See how the tongue and lips could move.</figcaption></figure>
+        <figure><a href="native-stress.webp"><img src="native-stress.webp" width="1190" height="849" loading="lazy" alt="A sentence stress exercise with a recording option"></a><figcaption>Record a sentence with a different word stressed.</figcaption></figure>
+        <figure><a href="native-playback.webp"><img src="native-playback.webp" width="1277" height="330" loading="lazy" alt="Audio controls for comparing recordings"></a><figcaption>Listen to the original and the adjusted examples side by side.</figcaption></figure>
       </div>
     </section>
 
@@ -110,7 +105,7 @@
     <section class="wrap section split" id="services" aria-labelledby="services-title">
       <div>
         <h2 id="services-title"><svg class="spark" aria-hidden="true"><use href="#spark"/></svg>Services</h2>
-        <p>Applied research, prototyping and technical advice for product teams, educators and clinicians.</p>
+        <p>We help hospital teams design home practice, educators test pronunciation feedback and product teams evaluate speech tools.</p>
       </div>
       <div class="services">
         <details>
