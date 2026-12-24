@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>LingualWell AI — Speech and language AI for social good</title>
-  <meta name="description" content="LingualWell AI develops assistive speech tools and multilingual learning technology. Explore research projects and applied AI services led by Dr. Zhengjun Yue.">
+  <title>LingualWell AI — Assistive speech and language technology</title>
+  <meta name="description" content="Explore Speech Therapist Agent, LingualWell AI’s flagship research prototype for therapist-guided speech and language practice between sessions.">
   <meta name="theme-color" content="#fcfaf4">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="site.css">
@@ -32,15 +32,31 @@
   <main id="main">
     <section class="hero wrap" aria-labelledby="headline">
       <div>
-        <h1 id="headline">Speech and<br>language AI for<br><em>social good.</em></h1>
-        <p>We build tools for pronunciation practice and study how AI can support people with aphasia and other speech and language difficulties.</p>
-        <a class="button solid" href="#projects">Explore our work <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <h1 id="headline">Assistive speech<br>and language<br><em>technology.</em></h1>
+        <p>We’re developing Speech Therapist Agent to help people practise everyday communication between sessions with a speech and language therapist.</p>
+        <a class="button solid" href="#projects">Explore the prototype <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
       <img class="conversation" src="conversation.svg" width="650" height="570" alt="Two faces in profile connected by a sound wave">
     </section>
 
     <section class="wrap section" id="projects" aria-labelledby="project-title">
-      <h2 id="project-title"><svg class="spark" aria-hidden="true"><use href="#spark"/></svg>Featured projects</h2>
+      <h2 id="project-title"><svg class="spark" aria-hidden="true"><use href="#spark"/></svg>Speech Therapist Agent</h2>
+      <article class="flagship" id="agent">
+        <img src="agent.svg" width="640" height="300" alt="">
+        <div>
+          <p class="label">Flagship research prototype</p>
+          <h3>“Could I have some water?”</h3>
+          <p>One person knows the words but finds it hard to say them clearly. Another can say each sound but struggles to find the word “water”. How should a practice tool respond?</p>
+          <p>In our proposed design, the therapist chooses a goal and a cue. A speaker with dysarthria might try the phrase at a slower pace. Someone with aphasia might use a clue about what goes in a glass. With permission, the therapist could listen to both attempts and decide what to try next.</p>
+          <details>
+            <summary><span class="closed">What we’re testing</span><span class="open">Hide details</span></summary>
+            <p>Can a therapist tell whether a word was missing or the software simply missed it? We want to test whether replaying a short recording alongside the transcript makes that distinction easier.</p>
+            <p>Our work draws on Dr. Yue’s research with hospitals in China and explores the needs of children and adults. The prototype is for research only and has not been validated for diagnosis or treatment.</p>
+          </details>
+          <a class="link" href="mailto:zhengjunyue@cuhk.edu.cn?subject=Speech%20Therapist%20Agent">Discuss a research collaboration <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </article>
+      <h2 class="related">Related research and education</h2>
       <div class="projects">
         <article>
           <img src="nativecoach.svg" width="640" height="300" alt="">
@@ -59,7 +75,7 @@
           <img src="semantic-tree.svg" width="640" height="300" alt="Illustration of the Semantic Tree linking words to actions and people">
           <p class="label">Aphasia research</p>
           <h3>SYLVA <span lang="zh-Hans">森语</span></h3>
-          <p>After a stroke, finding a word or connecting it to a sentence can be difficult. SYLVA explores how a virtual agent could guide practice at home with a therapist’s oversight.</p>
+          <p>After a stroke, finding a word or connecting it to a sentence can be difficult. SYLVA explores how word-finding cues could inform the Speech Therapist Agent for people with post-stroke aphasia.</p>
           <details>
             <summary><span class="closed">Project details</span><span class="open">Hide details</span></summary>
             <p>SYLVA stands for SYmbolic-neural Language &amp; Verb-Argument Agent. It preserves hesitations and pauses as someone describes a picture, then analyses who did what to whom. We are investigating whether it can estimate 27 features of connected speech on the APROCSA scale with limited expert-labelled data.</p>
@@ -78,17 +94,6 @@
             <p>We compare models with expert ratings of recorded interviews. We check the passages each model cites against the speaker’s words and the surrounding conversation. This helps distinguish a transcription mistake from a misinterpretation.</p>
             <p>In early experiments, lower average training error coincided with more underestimation of severe difficulties. Our next tests will use previously unseen speakers to check errors on each feature, the relative severity across speakers and how often the model misses high ratings.</p>
             <a class="link" href="mailto:zhengjunyue@cuhk.edu.cn?subject=Aphasia%20model%20evaluation">Discuss model evaluation <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
-          </details>
-        </article>
-        <article>
-          <img src="agent.svg" width="640" height="300" alt="">
-          <p class="label">Assistive speech research</p>
-          <h3>Speech Therapist Agent</h3>
-          <p>A research prototype that explores how a voice agent could guide speech practice between sessions with a therapist.</p>
-          <details>
-            <summary><span class="closed">Project details</span><span class="open">Hide details</span></summary>
-            <p>The project draws on Dr. Yue’s research collaborations with hospitals in China and explores how to support children and adults with speech difficulties, including dysarthria. The prototype is for research only and does not provide diagnosis or treatment.</p>
-            <a class="link" href="mailto:zhengjunyue@cuhk.edu.cn?subject=LingualWell%20AI%20%E2%80%94%20speech%20research">Discuss a research collaboration <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
           </details>
         </article>
       </div>
@@ -134,7 +139,8 @@
         <h2 id="about-title">Dr. Zhengjun Yue</h2>
         <p>I founded LingualWell AI to bring speech research into classrooms, clinics and everyday conversations.</p>
         <p>My PhD at the University of Sheffield focused on recognising dysarthric speech. I continued this research at King’s College London and later worked as an assistant professor at TU Delft in the Netherlands.</p>
-        <p>I’m also a co-founder of <a href="https://audiorealities.com/">Audio Realities</a>, where I work on generative audio.</p>
+        <p>I co-founded <a href="https://audiorealities.com/">Audio Realities</a>, a separate company in Germany. We took voice conversion from a research prototype to paid film dubbing projects in India. That work taught me how to check whether a voice still sounds like the speaker and when a human needs to listen again.</p>
+        <p>Existing academic grants support related speech and language research within their approved scope. LingualWell AI draws on what we learn from that research.</p>
         <a class="link" href="../">Academic profile <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
     </section>

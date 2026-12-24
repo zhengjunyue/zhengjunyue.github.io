@@ -68,7 +68,7 @@ a svg { width: 1.28em; height: 1.28em; flex: none }
   padding-block: clamp(52px, 4.7vw, 78px) clamp(58px, 5.3vw, 86px);
 }
 h1, h2, h3 { font-family: var(--serif); font-weight: 465; letter-spacing: -.046em }
-h1 { font-size: clamp(3rem, 6.46vw, 5.78rem); line-height: 1.01 }
+h1 { font-size: clamp(3rem, 5.95vw, 5.32rem); line-height: 1.01 }
 em { color: var(--teal); font-weight: 470 }
 p { font-size: 1.1rem; color: #405558; line-height: 1.6; text-wrap: pretty }
 .hero p { max-width: 25.8em; margin: 1.04em 0 1.5em; font-size: clamp(1.09rem, 1.48vw, 1.32rem) }
@@ -131,7 +131,7 @@ footer .brand { width: 174px }
   nav { order: 1; justify-content: space-between; width: 100%; gap: 0; font-size: .95rem }
   .hero, .projects, .split, .about { grid-template-columns: 100%; gap: 2rem }
   .hero { padding-block: 3.2rem 2rem }
-  h1 { font-size: min(12.4vw, 4.7rem); line-height: 1.05 }
+  h1 { font-size: min(11.7vw, 4.5rem); line-height: 1.05 }
   .hero p { max-width: 27em; width: 100%; margin: .8em 0 1.25em }
   .conversation { width: 100%; margin: 0 auto; max-width: 450px }
   .section { padding-block: 2.75rem }
@@ -158,3 +158,16 @@ footer .brand { width: 174px }
 .projects .demo { border: 1px solid var(--line); margin: .25rem 0 1.1rem; border-radius: 12px }
 .regional { margin-top: 1rem }
 h3 [lang] { font-size: .73em; letter-spacing: .01em; color: var(--teal) }
+
+.flagship { display: grid; grid-template-columns: 46% 1fr; gap: 5%; margin-top: 2rem; align-items: start }
+.flagship > img { border-radius: 20px; width: 100% }
+.flagship p + p { margin-top: .9rem }
+.related { border-top: 1px solid var(--line); margin-top: 3.5rem; padding-top: 3rem; font-size: clamp(2.15rem, 3.4vw, 3rem) }
+@media (min-width: 761px) {
+  .projects { grid-template-columns: repeat(3, minmax(0, 1fr)) }
+  .projects h3 { font-size: clamp(1.7rem, 2.45vw, 2.35rem) }
+}
+@media (max-width: 760px) {
+  .flagship { grid-template-columns: 100%; gap: 1.6rem; margin-top: 1.4rem }
+  .flagship > img { border-radius: 14px }
+}
