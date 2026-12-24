@@ -151,3 +151,10 @@ footer .brand { width: 174px }
   :root { scroll-behavior: auto }
   .button { transition: none }
 }
+
+
+.projects { row-gap: clamp(2.4rem, 4vw, 4rem) }
+.projects article { min-width: 0 }
+.projects .demo { border: 1px solid var(--line); margin: .25rem 0 1.1rem; border-radius: 12px }
+.regional { margin-top: 1rem }
+h3 [lang] { font-size: .73em; letter-spacing: .01em; color: var(--teal) }

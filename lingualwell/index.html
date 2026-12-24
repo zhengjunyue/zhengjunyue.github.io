@@ -33,7 +33,7 @@
     <section class="hero wrap" aria-labelledby="headline">
       <div>
         <h1 id="headline">Speech and<br>language AI for<br><em>social good.</em></h1>
-        <p>We build assistive technology for people with speech difficulties and tools for learning new languages.</p>
+        <p>We build tools for pronunciation practice and study how AI can support people with aphasia and other speech and language difficulties.</p>
         <a class="button solid" href="#projects">Explore our work <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
       <img class="conversation" src="conversation.svg" width="650" height="570" alt="Two faces in profile connected by a sound wave">
@@ -46,16 +46,43 @@
           <img src="nativecoach.svg" width="640" height="300" alt="">
           <p class="label">Education</p>
           <h3>NativeCoach</h3>
-          <p>A multilingual coaching prototype for learners who want to practise pronunciation at their own pace. Dutch support is in development.</p>
+          <p>What changes between “ship” and “sheep”? Our multilingual prototype pairs speech analysis with a 3D illustration of the tongue, lips and jaw. Dutch support is in development.</p>
           <details>
             <summary><span class="closed">Project details</span><span class="open">Hide details</span></summary>
-            <p>We’re studying how to turn speech recognition results into feedback a learner can use on the next attempt. A research demo is available on request.</p>
+            <p>We use vowel resonances and timing to suggest what to try next. The model illustrates a possible movement. A microphone cannot measure a learner’s tongue position directly.</p>
+            <a href="pronunciation.webp" aria-label="View a larger image of the NativeCoach articulation demo"><img class="demo" src="pronunciation.webp" width="1085" height="725" alt="NativeCoach prototype showing a cutaway of the mouth with controls for tongue position, lips and jaw" loading="lazy"></a>
+            <p>We want to learn whether hearing an example in your own voice, with your permission, makes it easier to apply a cue to a new word.</p>
             <a class="link" href="mailto:zhengjunyue@cuhk.edu.cn?subject=LingualWell%20AI%20%E2%80%94%20NativeCoach%20demo">Request a demo <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </details>
+        </article>
+        <article id="sylva">
+          <img src="semantic-tree.svg" width="640" height="300" alt="Illustration of the Semantic Tree linking words to actions and people">
+          <p class="label">Aphasia research</p>
+          <h3>SYLVA <span lang="zh-Hans">森语</span></h3>
+          <p>After a stroke, finding a word or connecting it to a sentence can be difficult. SYLVA explores how a virtual agent could guide practice at home with a therapist’s oversight.</p>
+          <details>
+            <summary><span class="closed">Project details</span><span class="open">Hide details</span></summary>
+            <p>SYLVA stands for SYmbolic-neural Language &amp; Verb-Argument Agent. It preserves hesitations and pauses as someone describes a picture, then analyses who did what to whom. We are investigating whether it can estimate 27 features of connected speech on the APROCSA scale with limited expert-labelled data.</p>
+            <p>The design includes separate reports for the speaker and clinician. It can suggest Semantic Feature Analysis (SFA) or Verb Network Strengthening Treatment (VNeST) exercises for review, gradually offer more cues and show patterns across sessions in a Semantic Tree.</p>
+            <p>This research prototype has not been validated for diagnosis or treatment.</p>
+            <a class="link" href="mailto:zhengjunyue@cuhk.edu.cn?subject=SYLVA%20research">Discuss SYLVA research <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </details>
+        </article>
+        <article id="speech-evidence">
+          <img src="speech-evidence.svg" width="640" height="300" alt="Illustration of two speech samples with different segments highlighted for review" loading="lazy">
+          <p class="label">Audio model evaluation</p>
+          <h3>Listening for differences</h3>
+          <p>Two speakers with aphasia can receive the same overall rating but struggle with different aspects of speech. Can an audio model hear the difference and point to the words or pauses that explain it?</p>
+          <details>
+            <summary><span class="closed">Project details</span><span class="open">Hide details</span></summary>
+            <p>We compare models with expert ratings of recorded interviews. We check the passages each model cites against the speaker’s words and the surrounding conversation. This helps distinguish a transcription mistake from a misinterpretation.</p>
+            <p>In early experiments, lower average training error coincided with more underestimation of severe difficulties. Our next tests will use previously unseen speakers to check errors on each feature, the relative severity across speakers and how often the model misses high ratings.</p>
+            <a class="link" href="mailto:zhengjunyue@cuhk.edu.cn?subject=Aphasia%20model%20evaluation">Discuss model evaluation <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
           </details>
         </article>
         <article>
           <img src="agent.svg" width="640" height="300" alt="">
-          <p class="label">Healthcare</p>
+          <p class="label">Assistive speech research</p>
           <h3>Speech Therapist Agent</h3>
           <p>A research prototype that explores how a voice agent could guide speech practice between sessions with a therapist.</p>
           <details>
@@ -64,6 +91,14 @@
             <a class="link" href="mailto:zhengjunyue@cuhk.edu.cn?subject=LingualWell%20AI%20%E2%80%94%20speech%20research">Discuss a research collaboration <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
           </details>
         </article>
+      </div>
+    </section>
+
+    <section class="wrap section split" aria-labelledby="frisian">
+      <h2 id="frisian">A question for Fryslân</h2>
+      <div>
+        <p>How could a pronunciation tool recognise regional variation in Frisian without marking a local pronunciation as an error?</p>
+        <p class="regional">In Leeuwarden, the Fryske Akademy and the University of Groningen’s Campus Fryslân jointly launched <a href="https://www.rug.nl/cf/nieuws/newitems/2026/launch-flareslab?lang=en">FLARESlab</a>. We would like to explore this question with local researchers, teachers and Frisian speakers.</p>
       </div>
     </section>
 
@@ -119,3 +154,4 @@
   </footer>
 </body>
 </html>
+
