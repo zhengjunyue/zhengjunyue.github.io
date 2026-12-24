@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>LingualWell AI — Speech and language AI for social good</title>
-  <meta name="description" content="LingualWell AI develops assistive speech and language technology for healthcare and education. Explore therapist-guided home practice and pronunciation coaching.">
+  <meta name="description" content="LingualWell AI develops assistive speech and language technology for education and healthcare. Explore pronunciation coaching and therapist-guided home practice.">
   <meta name="theme-color" content="#fcfaf4">
-  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="icon" href="mark.svg?v=conversation" type="image/svg+xml">
   <link rel="stylesheet" href="site.css?v=socialgood">
 </head>
 <body id="top">
@@ -20,10 +20,10 @@
   </svg>
   <a class="skip" href="#main">Skip to content</a>
   <header class="wrap">
-    <a class="brand" href="#top"><img src="logo.svg" width="260" height="48" alt="LingualWell AI"></a>
+    <a class="brand" href="#top"><img src="logo.svg?v=conversation" width="260" height="47" alt="LingualWell AI"></a>
     <nav aria-label="Main">
-      <a href="#healthcare">Healthcare</a>
       <a href="#education">Education</a>
+      <a href="#healthcare">Healthcare</a>
       <a href="#services">Services</a>
       <a href="#about">About</a>
     </nav>
@@ -34,24 +34,53 @@
     <section class="hero wrap" aria-labelledby="headline">
       <div>
         <h1 id="headline">Speech and<br>language AI<br><em>for social good.</em></h1>
-        <p>We build assistive tools for people with speech and language disorders and for language learners. Our goal is to make individual feedback available beyond the clinic and classroom.</p>
+        <p>We build assistive tools for language learners and for people with speech and language disorders. Our goal is to make individual feedback available beyond the clinic and classroom.</p>
         <a class="button solid" href="#projects">Explore our projects <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
       <img class="conversation" src="conversation.svg" width="650" height="570" alt="Two faces in profile connected by a sound wave">
     </section>
 
-    <section class="wrap section focus" id="projects" aria-label="Our work in healthcare and education">
+    <section class="wrap section focus" id="projects" aria-label="Our work in education and healthcare">
+      <div>
+        <h2><svg class="spark" aria-hidden="true"><use href="#spark"/></svg>Education</h2>
+        <h3>Personal feedback beyond class</h3>
+        <p>A learner preparing for a job interview may need more speaking practice than a group class allows. How can they tell what to try next?</p>
+        <p><a href="#education">NativeCoach</a> lets learners hear a contrast, see how to make a sound and try it in a new word. The aim is to be understood while keeping their own accent.</p>
+      </div>
       <div>
         <h2><svg class="spark" aria-hidden="true"><use href="#spark"/></svg>Healthcare</h2>
         <h3>Continuity of care at home</h3>
         <p>For someone with a speech or language disorder, even asking for a drink can take practice. Between visits, how can someone get a helpful cue and show their therapist what worked?</p>
         <p>Our flagship prototype, <a href="#healthcare">Speech Therapist Agent</a>, connects home practice with follow-up care. <a href="#sylva">SYLVA</a> focuses on finding words after a stroke.</p>
       </div>
+    </section>
+
+    <section class="wrap section" id="education" aria-labelledby="education-title">
+      <p class="label">Education</p>
+      <h2 id="education-title"><svg class="spark" aria-hidden="true"><use href="#spark"/></svg>NativeCoach</h2>
+      <article class="feature" id="nativecoach">
+        <img src="native-context.webp" width="557" height="372" alt="Illustration of a language learner practising for everyday conversations in a café" loading="lazy">
+        <div>
+          <h3>From one word to the next</h3>
+          <p>How does “ship” become “sheep”? Learners can compare their vowel with an example, see a possible tongue movement and try the sound in a new word. The 3D model illustrates a movement that could produce the sound. A microphone cannot measure tongue position directly.</p>
+          <p>In a Dutch class, a teacher might choose the vowel in “maan”. Can the learner then say “raam” without hearing it first? Can a listener recognise the word? We want to test that with adult learners and their teachers.</p>
+          <a class="link" href="mailto:zhengjunyue@cuhk.edu.cn?subject=NativeCoach%20demo">Discuss a classroom pilot <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </article>
+      <p class="gallery-intro">The prototype below shows English exercises. We’re developing Dutch materials and exploring playback in the learner’s own voice with their permission.</p>
+      <div class="gallery" aria-label="NativeCoach prototype screens">
+        <figure><a href="native-acoustics.webp"><img src="native-acoustics.webp" width="1053" height="811" loading="lazy" alt="Vowel chart and measured sound properties"></a><figcaption>Compare two vowels on a sound chart.</figcaption></figure>
+        <figure><a href="pronunciation.webp"><img src="pronunciation.webp" width="1085" height="725" loading="lazy" alt="Cutaway view of tongue, lips and jaw in the 3D model"></a><figcaption>See how the tongue and lips could move.</figcaption></figure>
+        <figure><a href="native-stress.webp"><img src="native-stress.webp" width="1190" height="849" loading="lazy" alt="A sentence stress exercise with a recording option"></a><figcaption>Record a sentence with a different word stressed.</figcaption></figure>
+        <figure><a href="native-playback.webp"><img src="native-playback.webp" width="1277" height="330" loading="lazy" alt="Audio controls for comparing recordings"></a><figcaption>Listen to the original and the adjusted examples side by side.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="wrap section split" aria-labelledby="frisian">
+      <h2 id="frisian">A question for Fryslân</h2>
       <div>
-        <h2><svg class="spark" aria-hidden="true"><use href="#spark"/></svg>Education</h2>
-        <h3>Personal feedback beyond class</h3>
-        <p>A learner preparing for a job interview may need more speaking practice than a group class allows. How can they tell what to try next?</p>
-        <p><a href="#education">NativeCoach</a> lets learners hear a contrast, see how to make a sound and try it in a new word. The aim is to be understood while keeping their own accent.</p>
+        <p>How could a pronunciation tool recognise regional variation in Frisian without marking a local pronunciation as an error?</p>
+        <p class="regional">In Leeuwarden, the Fryske Akademy and the University of Groningen’s Campus Fryslân jointly launched <a href="https://www.rug.nl/cf/nieuws/newitems/2026/launch-flareslab?lang=en">FLARESlab</a>. We would like to explore this question with local researchers, teachers and Frisian speakers.</p>
       </div>
     </section>
 
@@ -93,35 +122,6 @@
         </div>
         <a class="screen" href="sylva-picture.webp"><img src="sylva-picture.webp" width="1188" height="1400" alt="SYLVA asks the speaker to describe a person washing a plate. It gives the speaker time to pause and accepts speech or text." loading="lazy"></a>
       </article>
-    </section>
-
-    <section class="wrap section" id="education" aria-labelledby="education-title">
-      <p class="label">Education</p>
-      <h2 id="education-title"><svg class="spark" aria-hidden="true"><use href="#spark"/></svg>NativeCoach</h2>
-      <article class="feature" id="nativecoach">
-        <img src="native-context.webp" width="557" height="372" alt="Illustration of a language learner practising for everyday conversations in a café" loading="lazy">
-        <div>
-          <h3>From one word to the next</h3>
-          <p>How does “ship” become “sheep”? Learners can compare their vowel with an example, see a possible tongue movement and try the sound in a new word. The 3D model illustrates a movement that could produce the sound. A microphone cannot measure tongue position directly.</p>
-          <p>In a Dutch class, a teacher might choose the vowel in “maan”. Can the learner then say “raam” without hearing it first? Can a listener recognise the word? We want to test that with adult learners and their teachers.</p>
-          <a class="link" href="mailto:zhengjunyue@cuhk.edu.cn?subject=NativeCoach%20demo">Discuss a classroom pilot <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
-        </div>
-      </article>
-      <p class="gallery-intro">The prototype below shows English exercises. We’re developing Dutch materials and exploring playback in the learner’s own voice with their permission.</p>
-      <div class="gallery" aria-label="NativeCoach prototype screens">
-        <figure><a href="native-acoustics.webp"><img src="native-acoustics.webp" width="1053" height="811" loading="lazy" alt="Vowel chart and measured sound properties"></a><figcaption>Compare two vowels on a sound chart.</figcaption></figure>
-        <figure><a href="pronunciation.webp"><img src="pronunciation.webp" width="1085" height="725" loading="lazy" alt="Cutaway view of tongue, lips and jaw in the 3D model"></a><figcaption>See how the tongue and lips could move.</figcaption></figure>
-        <figure><a href="native-stress.webp"><img src="native-stress.webp" width="1190" height="849" loading="lazy" alt="A sentence stress exercise with a recording option"></a><figcaption>Record a sentence with a different word stressed.</figcaption></figure>
-        <figure><a href="native-playback.webp"><img src="native-playback.webp" width="1277" height="330" loading="lazy" alt="Audio controls for comparing recordings"></a><figcaption>Listen to the original and the adjusted examples side by side.</figcaption></figure>
-      </div>
-    </section>
-
-    <section class="wrap section split" aria-labelledby="frisian">
-      <h2 id="frisian">A question for Fryslân</h2>
-      <div>
-        <p>How could a pronunciation tool recognise regional variation in Frisian without marking a local pronunciation as an error?</p>
-        <p class="regional">In Leeuwarden, the Fryske Akademy and the University of Groningen’s Campus Fryslân jointly launched <a href="https://www.rug.nl/cf/nieuws/newitems/2026/launch-flareslab?lang=en">FLARESlab</a>. We would like to explore this question with local researchers, teachers and Frisian speakers.</p>
-      </div>
     </section>
 
     <section class="wrap section split" id="services" aria-labelledby="services-title">
@@ -172,7 +172,7 @@
   </main>
 
   <footer class="wrap">
-    <a class="brand" href="#top"><img src="logo.svg" width="260" height="48" alt="LingualWell AI"></a>
+    <a class="brand" href="#top"><img src="logo.svg?v=conversation" width="260" height="47" alt="LingualWell AI"></a>
     <a href="#top">Back to top <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
   </footer>
 </body>
