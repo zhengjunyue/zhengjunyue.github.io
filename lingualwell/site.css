@@ -18,11 +18,11 @@
   font-display: swap;
 }
 :root {
-  --paper: #fcfaf4;
-  --ink: #102f32;
-  --teal: #00776d;
-  --coral: #ed6038;
-  --line: #ccd6cf;
+  --paper: #fffbf3;
+  --ink: #262c48;
+  --indigo: #48558d;
+  --apricot: #db805d;
+  --line: #484f7d38;
   --serif: Newsreader, Georgia, serif;
   background: var(--paper);
   color: var(--ink);
@@ -33,17 +33,17 @@
 body, h1, h2, h3, p { margin: 0 }
 img { display: block; max-width: 100%; height: auto }
 a { color: inherit; text-underline-offset: .2em }
-a:hover, summary:hover { color: var(--teal) }
-:focus-visible { outline: 3px solid #d95123; outline-offset: 5px }
+a:hover, summary:hover { color: var(--indigo) }
+:focus-visible { outline: 3px solid #994728; outline-offset: 5px }
 .icons { position: absolute }
 .skip { position: absolute; transform: translateY(-150%); padding: 1rem; background: white }
 .skip:focus { transform: none }
 .wrap { width: min(86%, 1230px); margin-inline: auto }
 header, footer, nav, footer > a, .button, .link { display: flex; align-items: center }
 header, footer { min-height: 98px; justify-content: space-between; font-weight: 550 }
-header { gap: clamp(32px, 5vw, 82px); border-bottom: 1px solid var(--line) }
+header { gap: clamp(20px, 3.2vw, 52px); border-bottom: 1px solid var(--line) }
 .brand { width: clamp(188px, 16vw, 227px); margin-right: auto }
-nav { gap: clamp(30px, 3.5vw, 62px) }
+nav { gap: clamp(22px, 2.8vw, 46px) }
 nav a, footer a, .button, .link { text-decoration: none }
 nav a:hover { text-decoration: underline; text-underline-offset: .35em }
 footer > a, .link { gap: .55em }
@@ -59,7 +59,7 @@ a svg { width: 1.28em; height: 1.28em; flex: none }
 .down { transform: rotate(90deg) }
 .up { transform: rotate(-90deg) }
 .outline { padding: .72em 1.28em; border: 1.3px solid var(--ink); gap: .68em }
-.solid { color: white; background: var(--teal) }
+.solid { color: white; background: var(--indigo) }
 .button:hover { background: var(--ink); color: white }
 .hero {
   display: grid;
@@ -69,18 +69,18 @@ a svg { width: 1.28em; height: 1.28em; flex: none }
 }
 h1, h2, h3 { font-family: var(--serif); font-weight: 465; letter-spacing: -.046em }
 h1 { font-size: clamp(3rem, 5.95vw, 5.32rem); line-height: 1.01 }
-em { color: var(--teal); font-weight: 470 }
-p { font-size: 1.1rem; color: #405558; line-height: 1.6; text-wrap: pretty }
+em { color: var(--indigo); font-weight: 470 }
+p { font-size: 1.1rem; color: #39415e; line-height: 1.6; text-wrap: pretty }
 .hero p { max-width: 25.8em; margin: 1.04em 0 1.5em; font-size: clamp(1.09rem, 1.48vw, 1.32rem) }
 .conversation { width: 110%; max-width: none; margin-left: -3% }
 .section { border-top: 1px solid var(--line); padding-block: clamp(50px, 5.5vw, 84px) }
 h2 { font-size: clamp(2.5rem, 4vw, 3.6rem); line-height: 1.08 }
-.spark { width: .66em; height: .66em; margin-right: .38em; color: var(--coral) }
+.spark { width: .66em; height: .66em; margin-right: .38em; color: var(--apricot) }
 #projects { padding-top: clamp(42px, 3.8vw, 60px) }
 .projects, .split, .about { display: grid; grid-template-columns: 1fr 1fr; gap: 3.4% }
 .projects { margin-top: 2rem; align-items: start }
 .projects img { border-radius: 20px; width: 100%; margin-bottom: 1.7rem }
-.label { font-size: .79rem; letter-spacing: .13em; text-transform: uppercase; color: var(--teal); font-weight: 700; margin-bottom: .85em }
+.label { font-size: .79rem; letter-spacing: .13em; text-transform: uppercase; color: var(--indigo); font-weight: 700; margin-bottom: .85em }
 h3 { font-size: clamp(2rem, 2.85vw, 2.8rem); line-height: 1.15; margin-bottom: .25em }
 article p { max-width: 33em }
 details p { margin-bottom: 1rem }
@@ -95,26 +95,26 @@ summary::after {
               linear-gradient(currentColor 0 0) center / 2px 100% no-repeat;
 }
 details[open] summary::after { background-size: 100% 2px, 0 0 }
-article summary { width: fit-content; padding: 1.1rem 0; gap: .6rem; color: var(--teal) }
+article summary { width: fit-content; padding: 1.1rem 0; gap: .6rem; color: var(--indigo) }
 article summary:hover, .link:hover { text-decoration: underline; text-underline-offset: .2em }
 details:not([open]) .open, details[open] .closed { display: none }
-.link { color: var(--teal) }
+.link { color: var(--indigo) }
 .split { grid-template-columns: 39% auto; gap: 8% }
 .split h2 { margin-bottom: .35em }
 .services details { border-bottom: 1px solid var(--line); padding-block: 1.35rem }
 .services details:first-child { padding-top: 0 }
 .services summary { justify-content: space-between; font-size: clamp(1.13rem, 1.6vw, 1.45rem); font-weight: 510; letter-spacing: -.025em }
-.services summary::after { color: var(--teal) }
+.services summary::after { color: var(--indigo) }
 .services p { margin: .9rem 2rem 0 0 }
 .about { grid-template-columns: 29% auto; gap: 9%; align-items: center; padding-inline: 5% }
 .about img { border-radius: 50%; width: 100%; aspect-ratio: 1; object-fit: cover }
 .about p:not(.label) { margin-top: .9rem }
 .about .link { margin-top: 1.25rem }
-#contact { background: #094644; text-align: center; padding-block: clamp(60px, 6vw, 90px); color: var(--paper) }
-#contact h2 { font-size: clamp(4rem, 6.45vw, 6rem); font-style: italic }
+#contact { background: #262c48; text-align: center; padding-block: clamp(60px, 6vw, 90px); color: var(--paper) }
+#contact h1 { font-size: clamp(4rem, 6.45vw, 6rem); font-style: italic }
 #contact p { color: inherit; margin: .5em auto 1.5em; font-size: 1.2rem }
 #contact a { margin: auto; background: var(--paper); color: var(--ink) }
-#contact a:hover { background: #fbc69d }
+#contact a:hover { background: #ffcfb4 }
 footer .brand { width: 174px }
 
 @media (max-width: 1000px) {
@@ -157,7 +157,7 @@ footer .brand { width: 174px }
 .projects article { min-width: 0 }
 .projects .demo { border: 1px solid var(--line); margin: .25rem 0 1.1rem; border-radius: 12px }
 .regional { margin-top: 1rem }
-h3 [lang] { font-size: .73em; letter-spacing: .01em; color: var(--teal) }
+h3 [lang] { font-size: .73em; letter-spacing: .01em; color: var(--indigo) }
 
 
 .flagship, .feature { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); column-gap: 5%; margin-top: 2rem; align-items: start }
@@ -169,13 +169,13 @@ article .link { margin-top: 1.1rem }
 article strong { color: var(--ink) }
 article .status { font-size: .94rem }
 article details + details { border-top: 1px solid var(--line) }
-.feature h3 { font-size: clamp(2.4rem, 3.6vw, 3.45rem) }
+.feature .topic { font-size: clamp(2.4rem, 3.6vw, 3.45rem) }
 .screen { width: min(94%, 415px); margin-inline: auto }
 .gallery { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 2rem; margin-top: 2.4rem }
 figure { margin: 0 }
 .gallery a { display: grid; place-items: center; aspect-ratio: 1.3; background: white; border-radius: 14px; border: 1px solid var(--line); overflow: hidden }
 .gallery img { border-radius: 0 }
-.gallery a:hover, .screen:hover { outline: 2px solid var(--teal); outline-offset: 3px }
+.gallery a:hover, .screen:hover { outline: 2px solid var(--indigo); outline-offset: 3px }
 figcaption { margin-top: .65rem; font-size: 1rem }
 figure:last-child { grid-column: 1 / -1; width: min(100%, 920px); margin: 0 auto }
 figure:last-child a { aspect-ratio: auto }
@@ -190,7 +190,7 @@ figure:last-child a { aspect-ratio: auto }
 .focus { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7% }
 .focus h3 { margin: 1.15rem 0 .65rem; font-size: clamp(1.7rem, 2.45vw, 2.45rem) }
 .focus p + p { margin-top: .9rem }
-.focus a { font-weight: 650; color: var(--teal) }
+.focus a { font-weight: 650; color: var(--indigo) }
 .focus a:hover { color: var(--ink) }
 #education .feature { margin-top: 2rem; padding-top: 0; border-top: 0 }
 .gallery-intro { margin-top: 2.25rem; max-width: 60em }
@@ -206,4 +206,95 @@ figure:last-child a { aspect-ratio: auto }
   .focus h3 { margin-top: .7rem }
   nav { font-size: clamp(.8rem, 3.8vw, .98rem) }
   #education .feature { margin-top: 1.5rem }
+}
+
+body { isolation: isolate }
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 52% 71% at 51% 42%, #fffdf4 0%, #fffbedb8 36%, transparent 84%),
+    radial-gradient(ellipse 49% 63% at 88% 1%, #f6cec4 0%, #f7d8d0b3 52%, transparent 95%),
+    radial-gradient(ellipse 43% 80% at -3% 35%, #cbd2f2 0%, #dfe3f7 50%, transparent 100%),
+    radial-gradient(ellipse 55% 60% at 101% 78%, #cbe4d9 0%, #e0efe69e 56%, transparent 100%),
+    linear-gradient(128deg, #e1e6fa, #fff9ec 57%, #f9eee2);
+}
+p { color: #39415e }
+header .outline { background: #ffffff30 }
+header .outline:hover { background: var(--ink) }
+@media (max-width: 760px) {
+  body::before {
+    background:
+      linear-gradient(to bottom, transparent 76%, #fffbf3),
+      radial-gradient(ellipse 58% 47% at 5% 13%, #cfd7f5, transparent 100%),
+      radial-gradient(ellipse 75% 59% at 102% 3%, #facfc4, transparent 84%),
+      radial-gradient(ellipse 70% 40% at 100% 72%, #cde8de, transparent 96%),
+      linear-gradient(120deg, #f3f1ff, #fffbed 62%, #eff7ef);
+  }
+}
+@media print, (forced-colors: active) {
+  body::before { display: none }
+}
+#memberships .plans {min-width:0}
+#memberships dl, #memberships dd {margin:0}
+#memberships dl > div {padding:1.15rem 0;border-bottom:1px solid var(--line)}
+#memberships dl > div:first-child {padding-top:0}
+#memberships dt {display:flex;align-items:baseline;justify-content:space-between;gap:.5em;flex-wrap:wrap;font-size:clamp(1.25rem,1.8vw,1.6rem);font-weight:600;letter-spacing:-.03em}
+#memberships dt span {font-size:1.05rem;color:var(--indigo);font-variant-numeric:tabular-nums;letter-spacing:0}
+#memberships dd {margin-top:.35rem}
+#memberships details {margin-top:1.25rem}
+#memberships summary {font-weight:600;justify-content:space-between;color:var(--indigo)}
+#memberships details p {margin-top:.7rem}
+#healthcare video {display:block;width:100%;height:auto;background:var(--ink);border-radius:16px}
+#healthcare figure {margin:0;scroll-margin-top:2rem}
+#healthcare figcaption {color:#414d6e;font-size:.95rem;line-height:1.55}
+#healthcare [lang] {font-size:.72em;letter-spacing:0;color:var(--indigo)}
+#healthcare .label.regional {margin-top:1.7rem}
+  
+/* Shared navigation and page treatments */
+body { min-height: 100vh; display: flex; flex-direction: column }
+main { flex: 1 }
+header, footer { flex-shrink: 0 }
+header a { white-space: nowrap }
+nav [aria-current] { color: var(--indigo); text-decoration: underline; text-decoration-color: var(--apricot); text-decoration-thickness: 3px; text-underline-offset: .48em }
+header .outline[aria-current] { background: var(--ink); color: white }
+.section:first-child { border-top: 0 }
+.section h1 { font-size: clamp(2.6rem, 5vw, 4.65rem); line-height: 1.06; margin-bottom: .28em }
+.topic { font-size: clamp(2rem, 2.85vw, 2.8rem); margin-bottom: .25em; line-height: 1.12 }
+.focus .link { margin-top: 1.2rem }
+.invitation, #contact { background: linear-gradient(118deg, #262c48, #3e497c 78%, #505d94); border-radius: 22px; color: var(--paper) }
+.invitation { display: flex; gap: 1rem; align-items: center; justify-content: space-between; padding: clamp(2rem, 4vw, 4rem) 5% }
+.invitation p { color: inherit; font: 470 clamp(1.8rem, 3.2vw, 3rem)/1.1 var(--serif); letter-spacing: -.035em }
+.invitation a { background: var(--paper); color: var(--ink); flex: none }
+.invitation a:hover { background: #ffcfb4; color: var(--ink) }
+#contact { margin-top: clamp(2rem, 5vw, 5rem) }
+#contact .spark { color: #ffbc9b; width: .56em; height: .56em }
+#contact p { max-width: 35em }
+.enquiries { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.7rem; padding: 3rem 0; border-bottom: 1px solid var(--line) }
+.enquiries .link { font-size: 1.1rem }
+a:focus-visible { outline-offset: 3px }
+.invitation a:focus-visible, #contact a:focus-visible { outline-color: #ffcfb4 }
+@media (min-width: 761px) and (max-width: 910px) {
+  header .brand { width: 17vw }
+  header nav { gap: 1.6vw; font-size: .88rem }
+  .outline { padding-inline: .82em }
+}
+@media (max-width: 760px) {
+  nav { font-size: clamp(.75rem, 3.5vw, .98rem) }
+  nav a { padding-block: .45rem }
+  .invitation { flex-direction: column; align-items: start; padding: 1.8rem }
+  .enquiries { grid-template-columns: 1fr; padding: 2rem 0 }
+  #contact { padding: 3rem 0 }
+  #contact h1 { font-size: clamp(2.7rem, 12vw, 4rem) }
+  #contact p { font-size: 1.05rem }
+  #contact .button { padding: .8em; font-size: clamp(.77rem, 3.6vw, 1rem); gap: .45em }
+  .feature .topic, .topic { font-size: clamp(1.85rem, 8.5vw, 2.4rem) }
+  .section h1 { font-size: clamp(2.3rem, 10vw, 3.8rem) }
+}
+@media (max-width: 360px) {
+  nav { font-size: 3.55vw }
+  header .outline { font-size: .78rem }
 }

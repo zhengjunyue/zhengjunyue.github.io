@@ -7,62 +7,49 @@
   <meta name="description" content="LingualWell AI develops assistive speech and language technology for education and healthcare. Explore NativeCoach, our planned multilingual memberships and therapist-guided home practice.">
   <meta name="theme-color" content="#fffbf3">
   <link rel="icon" href="mark.svg?v=mist-apricot" type="image/svg+xml">
-  <link rel="stylesheet" href="site.css?v=socialgood">
-  <style>
-    /* Keep the same soft wash behind the header and the full page as it scrolls. */
-    :root {
-      --ink: #192f39;
-      --teal: #165954;
-      --line: rgba(27,57,65,.18);
-      --coral: #ca634f;
-      --paper: #fffbf3;
-    }
-    body { isolation: isolate }
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      z-index: -1;
-      pointer-events: none;
-      background:
-        radial-gradient(ellipse 52% 71% at 51% 42%, #fffdf4 0%, #fffbedb8 36%, transparent 84%),
-        radial-gradient(ellipse 49% 63% at 88% 1%, #f6cec4 0%, #f7d8d0b3 52%, transparent 95%),
-        radial-gradient(ellipse 43% 80% at -3% 35%, #cbd2f2 0%, #dfe3f7 50%, transparent 100%),
-        radial-gradient(ellipse 55% 60% at 101% 78%, #cbe4d9 0%, #e0efe69e 56%, transparent 100%),
-        linear-gradient(128deg, #e1e6fa, #fff9ec 57%, #f9eee2);
-    }
-    p { color: #34494f }
-    header .outline { background: #ffffff30 }
-    header .outline:hover { background: var(--ink) }
-    @media (max-width: 760px) {
-      body::before {
-        background:
-          linear-gradient(to bottom, transparent 76%, #fffbf3),
-          radial-gradient(ellipse 58% 47% at 5% 13%, #cfd7f5, transparent 100%),
-          radial-gradient(ellipse 75% 59% at 102% 3%, #facfc4, transparent 84%),
-          radial-gradient(ellipse 70% 40% at 100% 72%, #cde8de, transparent 96%),
-          linear-gradient(120deg, #f3f1ff, #fffbed 62%, #eff7ef);
+  <link rel="stylesheet" href="site.css?v=mist-pages-1">
+  <script>
+    // Keep demo links from earlier decks and bookmarks working.
+    (() => {
+      const routes = {
+        "education": "education.html",
+        "education-title": "education.html",
+        "nativecoach": "education.html",
+        "memberships": "education.html",
+        "membership-title": "education.html",
+        "frisian": "education.html",
+        "healthcare": "healthcare.html",
+        "project-title": "healthcare.html",
+        "agent": "healthcare.html",
+        "xiaohe-demo": "healthcare.html",
+        "xiaohe-caption": "healthcare.html",
+        "sylva": "healthcare.html",
+        "speech-evidence": "healthcare.html",
+        "sylva-demo": "healthcare.html",
+        "sylva-caption": "healthcare.html",
+        "wellbeing": "healthcare.html",
+        "wellbeing-title": "healthcare.html",
+        "services": "services.html",
+        "services-title": "services.html",
+        "evidence": "services.html",
+        "evidence-title": "services.html",
+        "about": "about.html",
+        "about-title": "about.html",
+        "team": "about.html",
+        "team-title": "about.html",
+        "contact": "contact.html",
+        "contact-title": "contact.html"
+      };
+      function followBookmark() {
+        const name = location.hash.slice(1);
+        if (Object.prototype.hasOwnProperty.call(routes, name)) {
+          location.replace(routes[name] + location.search + location.hash);
+        }
       }
-    }
-    @media print, (forced-colors: active) {
-      body::before { display: none }
-    }
-    #memberships .plans {min-width:0}
-    #memberships dl, #memberships dd {margin:0}
-    #memberships dl > div {padding:1.15rem 0;border-bottom:1px solid var(--line)}
-    #memberships dl > div:first-child {padding-top:0}
-    #memberships dt {display:flex;align-items:baseline;justify-content:space-between;gap:.5em;flex-wrap:wrap;font-size:clamp(1.25rem,1.8vw,1.6rem);font-weight:600;letter-spacing:-.03em}
-    #memberships dt span {font-size:1.05rem;color:var(--teal);font-variant-numeric:tabular-nums;letter-spacing:0}
-    #memberships dd {margin-top:.35rem}
-    #memberships details {margin-top:1.25rem}
-    #memberships summary {font-weight:600;justify-content:space-between;color:var(--teal)}
-    #memberships details p {margin-top:.7rem}
-    #healthcare video {display:block;width:100%;height:auto;background:var(--ink);border-radius:16px}
-    #healthcare figure {margin:0;scroll-margin-top:2rem}
-    #healthcare figcaption {color:#385659;font-size:.95rem;line-height:1.55}
-    #healthcare [lang] {font-size:.72em;letter-spacing:0;color:var(--teal)}
-    #healthcare .label.regional {margin-top:1.7rem}
-  </style>
+      followBookmark();
+      addEventListener("hashchange", followBookmark);
+    })();
+  </script>
 </head>
 <body id="top">
   <svg width="0" height="0" class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -75,14 +62,15 @@
   </svg>
   <a class="skip" href="#main">Skip to content</a>
   <header class="wrap">
-    <a class="brand" href="#top"><img src="logo.svg?v=mist-apricot" width="260" height="47" alt="LingualWell AI"></a>
+    <a class="brand" href="./"><img src="logo.svg?v=mist-apricot" width="260" height="47" alt="LingualWell AI"></a>
     <nav aria-label="Main">
-      <a href="#education">Education</a>
-      <a href="#healthcare">Healthcare</a>
-      <a href="#services">Services</a>
-      <a href="#about">About</a>
+      <a href="./" aria-current="page">Home</a>
+      <a href="education.html">Education</a>
+      <a href="healthcare.html">Healthcare</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
     </nav>
-    <a class="button outline" href="#contact">Get in touch <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="button outline" href="contact.html">Get in touch <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
   </header>
 
   <main id="main">
@@ -100,230 +88,22 @@
         <h2><svg class="spark" aria-hidden="true"><use href="#spark"/></svg>Education</h2>
         <h3>Personal feedback beyond class</h3>
         <p>A learner preparing for a job interview may need more speaking practice than a group class allows. How can they tell what to try next?</p>
-        <p><a href="#education">NativeCoach</a> combines speech analysis, interactive 3D models and personalised AI coaching. The goal is to help learners speak more clearly while keeping their own voice and accent.</p>
+        <p><a href="education.html">NativeCoach</a> combines speech analysis, interactive 3D models and personalised AI coaching. The goal is to help learners speak more clearly while keeping their own voice and accent.</p>
+        <a class="link" href="education.html">Explore NativeCoach <svg aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
       <div>
         <h2><svg class="spark" aria-hidden="true"><use href="#spark"/></svg>Healthcare</h2>
         <h3>Continuity of care at home</h3>
         <p>For someone with a speech or language disorder, even asking for a drink can take practice. Between visits, how can someone get a helpful cue and show their therapist what worked?</p>
-        <p><a href="#xiaohe-demo">Xiaohe</a> guides practice for adults with dysarthria. <a href="#sylva-demo">SYLVA</a> helps people with aphasia practise finding words after a stroke. We’re also exploring <a href="#wellbeing">mental health support at home</a>.</p>
+        <p><a href="healthcare.html#xiaohe-demo">Xiaohe</a> guides practice for adults with dysarthria. <a href="healthcare.html#sylva-demo">SYLVA</a> helps people with aphasia practise finding words after a stroke. We’re also exploring <a href="healthcare.html#wellbeing">mental health support at home</a>.</p>
+        <a class="link" href="healthcare.html">Explore healthcare demos <svg aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
     </section>
-
-    <section class="wrap section" id="education" aria-labelledby="education-title">
-      <p class="label">Education</p>
-      <h2 id="education-title"><svg class="spark" aria-hidden="true"><use href="#spark"/></svg>NativeCoach</h2>
-      <article class="feature" id="nativecoach">
-        <img src="native-context.webp" width="557" height="372" alt="Illustration of a language learner practising for everyday conversations in a café" loading="lazy">
-        <div>
-          <h3>You meant “sheep”. They heard “ship”.</h3>
-          <p><strong>Hear the difference.</strong> Compare your recording of “sheep” with a reference. NativeCoach analyses how the vowel sounds and how long it lasts.</p>
-          <p><strong>See how to make the sound.</strong> Explore an interactive 3D model of tongue, lip and jaw movements estimated from your recording.</p>
-          <p><strong>Try a personalised tip.</strong> The AI coach might suggest raising your tongue slightly for “sheep”. Now try the same vowel in “cheese”. Can a listener recognise the word?</p>
-          <a class="link" href="#memberships">Explore planned memberships <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
-          <a class="link" href="mailto:zhengjunyue@cuhk.edu.cn?subject=NativeCoach%20demo">Discuss a classroom pilot <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
-        </div>
-      </article>
-      <p class="gallery-intro">These screens show our English prototype. We’re developing Dutch exercises and looking for language teachers to test them with adult learners.</p>
-      <div class="gallery" aria-label="NativeCoach prototype screens">
-        <figure><a href="native-acoustics.webp"><img src="native-acoustics.webp" width="1053" height="811" loading="lazy" alt="Vowel chart and measured sound properties"></a><figcaption>Compare your attempts at the vowel in “cheese” with a reference.</figcaption></figure>
-        <figure><a href="pronunciation.webp"><img src="pronunciation.webp" width="1085" height="725" loading="lazy" alt="Cutaway view of tongue, lips and jaw in the 3D model"></a><figcaption>Explore how the tongue, lips and jaw could move to shape a vowel.</figcaption></figure>
-        <figure><a href="native-stress.webp"><img src="native-stress.webp" width="1190" height="849" loading="lazy" alt="A sentence stress exercise with a recording option"></a><figcaption>Record a sentence and try stressing a different word.</figcaption></figure>
-        <figure><a href="native-playback.webp"><img src="native-playback.webp" width="1277" height="330" loading="lazy" alt="Audio controls for comparing recordings"></a><figcaption>Compare your recording with a reference. We’re also exploring an option to hear the target pronunciation in your own voice, with your permission.</figcaption></figure>
-      </div>
-    </section>
-
-    <section class="wrap section split" id="memberships" aria-labelledby="membership-title">
-      <div>
-        <p class="label">NativeCoach memberships</p>
-        <h2 id="membership-title">Keep practising after class</h2>
-        <p>Maybe your Dutch course has ended, but you have a job interview next month. We’re designing monthly plans so you can keep working on the words you need, on your own schedule.</p>
-        <p class="regional"><strong>These are proposed prices.</strong> We’re inviting feedback before launch. Subscriptions aren’t on sale yet.</p>
-        <a class="link regional" href="mailto:zhengjunyue@cuhk.edu.cn?subject=NativeCoach%20language%20request&amp;body=I%20would%20like%20to%20practise%20...%0AThe%20situation%20I%20want%20help%20with%20is%20...">Tell us which language you need <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
-      </div>
-      <div class="plans">
-        <dl>
-          <div><dt>Free <span>€0</span></dt>
-            <dd>Try a short lesson. Hear an example, record a word and test one tip on your next attempt.</dd></div>
-          <div><dt>Basic <span>€5.99 a month</span></dt>
-            <dd>Practise one language with personalised feedback. Revisit difficult words and compare your attempts over time.</dd></div>
-          <div><dt>Premium <span>€12.99 a month</span></dt>
-            <dd>Switch between languages and keep a separate practice plan for each one. Explore how the tongue, lips and jaw move in 3D.</dd></div>
-        </dl>
-        <details>
-          <summary>What if my school pays?</summary>
-          <p>We plan to offer an eight-week pilot for up to 25 adults and an annual licence for schools. You wouldn’t need a personal subscription while your course covers access.</p>
-          <a class="link regional" href="mailto:zhengjunyue@cuhk.edu.cn?subject=NativeCoach%20school%20licence">Ask about a school licence <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
-        </details>
-      </div>
-    </section>
-
-    <section class="wrap section split" aria-labelledby="frisian">
-      <h2 id="frisian">Which languages could NativeCoach add?</h2>
-      <div>
-        <p><strong>English, Dutch and Mandarin.</strong> We have an English prototype and are developing Dutch exercises. Mandarin could follow. We’ll ask teachers and local speakers to check that each tip helps someone be understood without asking them to lose their accent.</p>
-        <p class="regional">We’re also considering German, French, Spanish and Arabic. Requests from learners and the availability of people to review the lessons will guide our choice.</p>
-        <p class="regional"><strong>Languages with limited speech data.</strong> In Fryslân, could NativeCoach recognise different regional pronunciations of a Frisian word and accept them all?</p>
-        <p class="regional">In Leeuwarden, the Fryske Akademy and the University of Groningen’s Campus Fryslân jointly launched <a href="https://www.rug.nl/cf/nieuws/newitems/2026/launch-flareslab?lang=en">FLARESlab</a>. We would like to explore this question with local researchers, teachers and Frisian speakers.</p>
-        <p class="regional"><strong>Speech therapy.</strong> We’d also like to explore whether people with speech disorders could use the 3D model to practise a sound chosen by their therapist. This would require separate clinical evaluation.</p>
-      </div>
-    </section>
-
-    <section class="wrap section" id="healthcare" aria-labelledby="project-title">
-      <p class="label">Healthcare &nbsp; / &nbsp; Speech Therapist Agent</p>
-      <h2 id="project-title"><svg class="spark" aria-hidden="true"><use href="#spark"/></svg>Xiaohe <span lang="zh-Hans">小禾</span></h2>
-      <article class="flagship" id="agent">
-        <div>
-          <figure id="xiaohe-demo">
-            <video controls playsinline preload="none" width="960" height="608" poster="xiaohe-demo.webp" aria-label="Xiaohe Mandarin demonstration" aria-describedby="xiaohe-caption">
-              <source src="xiaohe-demo.mp4" type="video/mp4">
-              <a href="xiaohe-demo.mp4">Open the Xiaohe video</a>
-            </video>
-            <figcaption id="xiaohe-caption"><strong>Mandarin demo, 5 min 59 sec.</strong> Follow a sustained vowel and a word prompt through a review of speech patterns and a practice plan. Scores illustrate the interface only.</figcaption>
-          </figure>
-          <p class="label regional">What we saw in the clinic</p>
-          <p>While observing speech therapy at the Eighth Affiliated Hospital, Sun Yat-sen University, we saw how much guidance goes into choosing a single exercise. Xiaohe brings that question home for adults with neurogenic dysarthria, a speech difficulty caused by changes in the nervous system.</p>
-          <a class="link" href="mailto:zhengjunyue@cuhk.edu.cn?subject=Xiaohe%20clinical%20walkthrough">Arrange a walkthrough for your team <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
-        </div>
-        <div>
-          <h3>What should I practise next?</h3>
-          <p><strong>Choose a target.</strong> Xiaohe looks at breathing, voice, resonance, articulation and rhythm. A therapist can review which sounds were unclear and how steadily the speaker held a vowel.</p>
-          <p><strong>Try a cue.</strong> The on-screen coach models a sound. The speaker can follow the pitch trace as they try it, then repeat the task without the example.</p>
-          <p><strong>Try something new.</strong> We’re exploring how Xiaohe could learn from earlier attempts. If a cue helps, the coach could gradually withdraw it and check whether the speaker can use the sound in a new everyday phrase.</p>
-          <details>
-            <summary><span class="closed">How Xiaohe selects an exercise</span><span class="open">Hide technical details</span></summary>
-            <p>Rehabilitation manuals and therapists’ experience inform the practice tasks. Xiaohe compares likely speech sounds at phoneme level and tracks pitch contours, formants and voice stability. These measurements help guide the choice of exercise and the type of feedback.</p>
-            <p>Our next step is to compare exercise choices with therapists’ decisions and test what changes when the agent cannot use prior sessions. Future studies with patients would require separate approvals and consent.</p>
-            <a href="speech-therapist-agent.webp">View a Mandarin word prompt</a>
-          </details>
-          <p class="status">Xiaohe is a prototype. We have yet to test its clinical benefit.</p>
-        </div>
-      </article>
-      <article class="feature" id="sylva">
-        <div>
-          <p class="label">Language practice after stroke</p>
-          <h3>SYLVA <span lang="zh-Hans">森语</span></h3>
-          <p>Who pushed whom? A speaker with aphasia may find the right words but switch the people in the sentence. SYLVA gives them time to describe a picture and keeps pauses in the transcript.</p>
-          <p>The English demo shows how “The boy pushes the girl” leads to a closer look at the picture. The speaker can try again with a hint about who is doing the pushing. The clinician can review the words and pauses behind that suggestion.</p>
-          <details>
-            <summary><span class="closed">Practice and the Semantic Tree</span><span class="open">Hide details</span></summary>
-            <p>Verb Network Strengthening Treatment links a verb to the people and objects involved. For word finding, Semantic Feature Analysis invites the speaker to describe what an object does. The Semantic Tree illustrates which responses came independently and which needed a cue.</p>
-            <p>We are testing estimates of 27 connected speech features on the APROCSA scale. Each needs independent validation.</p>
-          </details>
-          <details id="speech-evidence">
-            <summary><span class="closed">How we check the audio</span><span class="open">Hide details</span></summary>
-            <p>Did the speaker leave out a verb, or did the software miss it? We compare model explanations with interviews and expert ratings. Early tests showed that average training error could fall even as the model more often underestimated severe difficulties. We plan to test each feature with new speakers.</p>
-          </details>
-          <a class="link" href="mailto:zhengjunyue@cuhk.edu.cn?subject=SYLVA">Discuss SYLVA <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
-        </div>
-        <figure id="sylva-demo">
-          <video controls playsinline preload="none" width="1280" height="720" poster="sylva-practice.webp" aria-label="SYLVA English demonstration" aria-describedby="sylva-caption">
-            <source src="sylva-practice.mp4" type="video/mp4">
-            <a href="sylva-practice.mp4">Open the SYLVA video</a>
-          </video>
-          <figcaption id="sylva-caption"><strong>English demo, 31 sec.</strong> Three picture descriptions lead to separate reports for the speaker and clinician, guided verb practice and a Semantic Tree. The scores are examples and do not establish clinical improvement.</figcaption>
-          <a class="link" href="sylva-picture.webp">Explore a picture prompt <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
-        </figure>
-      </article>
-    </section>
-
-    <section class="wrap section split" id="wellbeing" aria-labelledby="wellbeing-title">
-      <div>
-        <p class="label">Future project</p>
-        <h2 id="wellbeing-title">Mental health support at home</h2>
-      </div>
-      <div>
-        <p>How do you put a difficult week into words when you finally sit down with a professional? We’re exploring a multilingual companion that could help people reflect on changes in mood across life stages and prepare for that conversation.</p>
-        <p class="regional">Someone might rehearse a conversation about support with a partner. During pregnancy, they might keep a private record of mood changes and choose what to discuss with their maternity care team.</p>
-        <p class="regional">This is an early concept. It offers no diagnosis, treatment or crisis service. Before testing, we would work with clinicians on privacy, safety and when to involve a professional.</p>
-      </div>
-    </section>
-
-    <section class="wrap section split" id="evidence" aria-labelledby="evidence-title">
-      <div>
-        <p class="label">Evidence and pilots</p>
-        <h2 id="evidence-title">What can we show today?</h2>
-        <p>As of December 2026, we have three prototypes available for demonstration. Collaborators at a hospital, language schools and universities have confirmed in writing that they would like to try our prototypes. We’re looking for our first paid pilot.</p>
-        <a class="link" style="margin-top: 1.15rem" href="mailto:zhengjunyue@cuhk.edu.cn?subject=LingualWell%20pilot%20discussion">Discuss a pilot <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
-      </div>
-      <div class="services">
-        <details open>
-          <summary>How does our feedback differ?</summary>
-          <p><a href="https://www.uitspraaktraining.nl/app">SpreekTour</a> offers listening exercises, animations and feedback. Our question is whether a cue based on the vowel you just pronounced helps you say a new word. <a href="#education">NativeCoach</a> compares the vowel’s quality and duration with a reference and shows a possible movement in 3D.</p>
-          <p><a href="https://www.logoclicks.nl/logoclicks/logoclicks-digitalizing-of-therapy-for-patients-with-aphasia/">Logoclicks</a> lets therapists assign exercises and review progress. With the speaker’s permission, <a href="#healthcare">Xiaohe</a> would link a hint to the recordings just before and after it. A therapist could then hear which words came independently and check any gaps in the transcript.</p>
-        </details>
-        <details>
-          <summary>What has the research established?</summary>
-          <p>In a <a href="https://ieeexplore.ieee.org/document/10888412/">2025 study</a>, Dr Yue and colleagues combined audio with measured speech movements. Their model achieved a 10.5% word error rate on dysarthric speech overall and 20.8% for severe dysarthria.</p>
-          <p>Those results apply to the study. NativeCoach estimates movement from audio alone. We still need to compare those estimates with measured movements and test whether listeners find the words easier to understand.</p>
-        </details>
-        <details>
-          <summary>How would a Dutch classroom pilot work?</summary>
-          <p>We propose eight weeks with up to 25 adults learning Dutch. Two listeners would hear unfamiliar words in a random order, without knowing which recordings came first. We would compare how many words they recognise before and after practice and track how much time teachers spend on feedback.</p>
-          <p><a href="https://www.blikopwerk.nl/wp-content/uploads/2026/07/Jaarverslag-inburgeren-2025.pdf">Blik op Werk counted 121 certified integration schools</a> at the end of 2025. We want to start with one class. If the centre chooses to continue, teachers could reuse the materials with four groups of 25 per site each year. Our three-year scenario assumes one licensed site, then five, then 12. At full capacity, those 12 sites could serve 1,200 learners a year.</p>
-          <p>After repeat use in the Netherlands, we could explore Flanders with local teachers who can review regional pronunciations.</p>
-        </details>
-      </div>
-    </section>
-
-    <section class="wrap section split" id="services" aria-labelledby="services-title">
-      <div>
-        <h2 id="services-title"><svg class="spark" aria-hidden="true"><use href="#spark"/></svg>Services</h2>
-        <p>We help hospital teams design home practice, educators test pronunciation feedback and product teams evaluate speech tools.</p>
-      </div>
-      <div class="services">
-        <details>
-          <summary>Speech recognition and accessibility</summary>
-          <p>We test where speech recognition systems struggle with different accents and speech patterns. We can adapt models and build assistive tools for speakers with dysarthria or other speech difficulties.</p>
-        </details>
-        <details>
-          <summary>Language learning technology</summary>
-          <p>We’re exploring ways for learning platforms to add NativeCoach feedback to an existing lesson through an API. A platform could pay for the exercises its learners use.</p>
-        </details>
-        <details>
-          <summary>Voice agents and robotics</summary>
-          <p>An educational robot could play a model phrase, listen to a learner and offer a pronunciation tip before the next turn. We’d like to explore a licence per device with robot makers.</p>
-        </details>
-        <details>
-          <summary>Generative audio and voice</summary>
-          <p>We advise on speech synthesis, voice conversion and multilingual audio production, including how to evaluate intelligibility and naturalness and obtain consent from speakers.</p>
-        </details>
-      </div>
-    </section>
-
-    <section class="wrap section about" id="about" aria-labelledby="about-title">
-      <img src="../files/Yue_Zhengjun.jpg" width="340" height="350" alt="Dr. Zhengjun Yue" loading="lazy">
-      <div>
-        <p class="label">About the founder</p>
-        <h2 id="about-title">Dr. Zhengjun Yue</h2>
-        <p>I founded LingualWell AI because a conversation that matters rarely happens in a clinic or a classroom. I want people to be able to practise for it on their own terms, with guidance from therapists and teachers.</p>
-        <p>My PhD at the University of Sheffield focused on recognising dysarthric speech. I continued this research at King’s College London and later worked as an assistant professor at TU Delft in the Netherlands.</p>
-        <p>I co-founded <a href="https://audiorealities.com/">Audio Realities</a>, a separate company in Germany. We used voice conversion for paid dubbing work on five Indian films in five languages. That work taught me how to check whether a voice still sounds like the speaker and when a human needs to listen again.</p>
-        <p>Existing academic grants support related speech and language research within their approved scope. LingualWell AI draws on what we learn from that research.</p>
-        <a class="link" href="../">Academic profile <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
-      </div>
-    </section>
-
-    <section class="wrap section split" id="team" aria-labelledby="team-title">
-      <h2 id="team-title">Our team</h2>
-      <div>
-        <p><strong>Dr Zhengjun Yue</strong> founded LingualWell AI and leads product development. The team includes <strong>Hao Yang</strong>, <strong>Mingda Wang</strong> and <strong>Qi Wang</strong>.</p>
-        <p class="regional">We’ve also identified potential co-founders in the Netherlands, Germany, Switzerland and the UK. We want our team to bring different professional and cultural perspectives to speech therapy, language education and engineering.</p>
-        <p class="regional">The languages we speak and the communities we work with shape how we hear an accent, interpret a pause or offer a helpful cue.</p>
-      </div>
-    </section>
-
-    <section id="contact" aria-labelledby="contact-title">
-      <div class="wrap">
-        <h2 id="contact-title">Let’s talk.</h2>
-        <p>We welcome hospital teams, speech therapists and educators who would like to try a demo or help shape a pilot.</p>
-        <a class="button" href="mailto:zhengjunyue@cuhk.edu.cn?subject=LingualWell%20AI">zhengjunyue@cuhk.edu.cn <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
-      </div>
-    </section>
+    <aside class="wrap invitation"><p>Interested in a demo or a pilot?</p><a class="button" href="contact.html">Get in touch <svg aria-hidden="true"><use href="#arrow"/></svg></a></aside>
   </main>
 
   <footer class="wrap">
-    <a class="brand" href="#top"><img src="logo.svg?v=mist-apricot" width="260" height="47" alt="LingualWell AI"></a>
+    <a class="brand" href="./"><img src="logo.svg?v=mist-apricot" width="260" height="47" alt="LingualWell AI"></a>
     <a href="#top">Back to top <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
   </footer>
 </body>
