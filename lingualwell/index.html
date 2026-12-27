@@ -4,10 +4,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>LingualWell AI — Speech and language AI for social good</title>
-  <meta name="description" content="LingualWell AI develops assistive speech and language technology for education and healthcare. Explore pronunciation coaching and therapist-guided home practice.">
+  <meta name="description" content="LingualWell AI develops assistive speech and language technology for education and healthcare. Explore NativeCoach, our planned multilingual memberships and therapist-guided home practice.">
   <meta name="theme-color" content="#fcfaf4">
   <link rel="icon" href="mark.svg?v=conversation" type="image/svg+xml">
   <link rel="stylesheet" href="site.css?v=socialgood">
+  <style>
+    #memberships .plans {min-width:0}
+    #memberships dl, #memberships dd {margin:0}
+    #memberships dl > div {padding:1.15rem 0;border-bottom:1px solid var(--line)}
+    #memberships dl > div:first-child {padding-top:0}
+    #memberships dt {display:flex;align-items:baseline;justify-content:space-between;gap:.5em;flex-wrap:wrap;font-size:clamp(1.25rem,1.8vw,1.6rem);font-weight:600;letter-spacing:-.03em}
+    #memberships dt span {font-size:1.05rem;color:var(--teal);font-variant-numeric:tabular-nums;letter-spacing:0}
+    #memberships dd {margin-top:.35rem}
+    #memberships details {margin-top:1.25rem}
+    #memberships summary {font-weight:600;justify-content:space-between;color:var(--teal)}
+    #memberships details p {margin-top:.7rem}
+  </style>
 </head>
 <body id="top">
   <svg width="0" height="0" class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -65,6 +77,7 @@
           <p><strong>Hear the difference.</strong> Compare your recording of “sheep” with a reference. NativeCoach analyses how the vowel sounds and how long it lasts.</p>
           <p><strong>See how to make the sound.</strong> Explore an interactive 3D model of tongue, lip and jaw movements estimated from your recording.</p>
           <p><strong>Try a personalised tip.</strong> The AI coach might suggest raising your tongue slightly for “sheep”. Now try the same vowel in “cheese”. Can a listener recognise the word?</p>
+          <a class="link" href="#memberships">Explore planned memberships <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
           <a class="link" href="mailto:zhengjunyue@cuhk.edu.cn?subject=NativeCoach%20demo">Discuss a classroom pilot <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
       </article>
@@ -77,10 +90,37 @@
       </div>
     </section>
 
-    <section class="wrap section split" aria-labelledby="frisian">
-      <h2 id="frisian">Where could this help next?</h2>
+    <section class="wrap section split" id="memberships" aria-labelledby="membership-title">
       <div>
-        <p><strong>Languages with limited speech data.</strong> In Fryslân, could NativeCoach recognise different regional pronunciations of a Frisian word and accept them all?</p>
+        <p class="label">NativeCoach memberships</p>
+        <h2 id="membership-title">Keep practising after class</h2>
+        <p>Maybe your Dutch course has ended, but you have a job interview next month. We’re designing monthly plans so you can keep working on the words you need, on your own schedule.</p>
+        <p class="regional"><strong>These are proposed prices.</strong> We’re inviting feedback before launch. Subscriptions aren’t on sale yet.</p>
+        <a class="link regional" href="mailto:zhengjunyue@cuhk.edu.cn?subject=NativeCoach%20language%20request&amp;body=I%20would%20like%20to%20practise%20...%0AThe%20situation%20I%20want%20help%20with%20is%20...">Tell us which language you need <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="plans">
+        <dl>
+          <div><dt>Free <span>€0</span></dt>
+            <dd>Try a short lesson. Hear an example, record a word and test one tip on your next attempt.</dd></div>
+          <div><dt>Basic <span>€5.99 a month</span></dt>
+            <dd>Practise one language with personalised feedback. Revisit difficult words and compare your attempts over time.</dd></div>
+          <div><dt>Premium <span>€12.99 a month</span></dt>
+            <dd>Switch between languages and keep a separate practice plan for each one. Explore how the tongue, lips and jaw move in 3D.</dd></div>
+        </dl>
+        <details>
+          <summary>What if my school pays?</summary>
+          <p>We plan to offer an eight-week pilot for up to 25 adults and an annual licence for schools. You wouldn’t need a personal subscription while your course covers access.</p>
+          <a class="link regional" href="mailto:zhengjunyue@cuhk.edu.cn?subject=NativeCoach%20school%20licence">Ask about a school licence <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </details>
+      </div>
+    </section>
+
+    <section class="wrap section split" aria-labelledby="frisian">
+      <h2 id="frisian">Which languages come next?</h2>
+      <div>
+        <p><strong>English, Dutch and Mandarin.</strong> We have an English prototype and are developing Dutch exercises. Mandarin could follow. We’ll ask teachers and local speakers to check that each tip helps someone be understood without asking them to lose their accent.</p>
+        <p class="regional">We’re also considering German, French, Spanish and Arabic. Requests from learners and the availability of people to review the lessons will guide our choice.</p>
+        <p class="regional"><strong>Languages with limited speech data.</strong> In Fryslân, could NativeCoach recognise different regional pronunciations of a Frisian word and accept them all?</p>
         <p class="regional">In Leeuwarden, the Fryske Akademy and the University of Groningen’s Campus Fryslân jointly launched <a href="https://www.rug.nl/cf/nieuws/newitems/2026/launch-flareslab?lang=en">FLARESlab</a>. We would like to explore this question with local researchers, teachers and Frisian speakers.</p>
         <p class="regional"><strong>Speech therapy.</strong> We’d also like to explore whether people with speech disorders could use the 3D model to practise a sound chosen by their therapist. This would require separate clinical evaluation.</p>
       </div>
@@ -168,11 +208,11 @@
         </details>
         <details>
           <summary>Language learning technology</summary>
-          <p>We design and evaluate speaking exercises, pronunciation feedback and multilingual conversation tools with teachers and learning platforms.</p>
+          <p>We’re exploring ways for learning platforms to add NativeCoach feedback to an existing lesson through an API. A platform could pay for the exercises its learners use.</p>
         </details>
         <details>
           <summary>Voice agents and robotics</summary>
-          <p>We prototype spoken controls for devices and robots, from recognising a command to asking for clarification when the speaker’s intent is unclear.</p>
+          <p>An educational robot could play a model phrase, listen to a learner and offer a pronunciation tip before the next turn. We’d like to explore a licence per device with robot makers.</p>
         </details>
         <details>
           <summary>Generative audio and voice</summary>
