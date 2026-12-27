@@ -5,10 +5,50 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>LingualWell AI — Speech and language AI for social good</title>
   <meta name="description" content="LingualWell AI develops assistive speech and language technology for education and healthcare. Explore NativeCoach, our planned multilingual memberships and therapist-guided home practice.">
-  <meta name="theme-color" content="#fcfaf4">
+  <meta name="theme-color" content="#fffbf3">
   <link rel="icon" href="mark.svg?v=conversation" type="image/svg+xml">
   <link rel="stylesheet" href="site.css?v=socialgood">
   <style>
+    /* Keep the same soft wash behind the header and the full page as it scrolls. */
+    :root {
+      --ink: #192f39;
+      --teal: #165954;
+      --line: rgba(27,57,65,.18);
+      --coral: #ca634f;
+      --paper: #fffbf3;
+    }
+    body { isolation: isolate }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 52% 71% at 51% 42%, #fffdf4 0%, #fffbedb8 36%, transparent 84%),
+        radial-gradient(ellipse 49% 63% at 88% 1%, #f6cec4 0%, #f7d8d0b3 52%, transparent 95%),
+        radial-gradient(ellipse 43% 80% at -3% 35%, #cbd2f2 0%, #dfe3f7 50%, transparent 100%),
+        radial-gradient(ellipse 55% 60% at 101% 78%, #cbe4d9 0%, #e0efe69e 56%, transparent 100%),
+        linear-gradient(128deg, #e1e6fa, #fff9ec 57%, #f9eee2);
+    }
+    .hero .conversation { filter: saturate(.75) contrast(.96) }
+    p { color: #34494f }
+    header .outline { background: #ffffff30 }
+    header .outline:hover { background: var(--ink) }
+    @media (max-width: 760px) {
+      body::before {
+        background:
+          linear-gradient(to bottom, transparent 76%, #fffbf3),
+          radial-gradient(ellipse 58% 47% at 5% 13%, #cfd7f5, transparent 100%),
+          radial-gradient(ellipse 75% 59% at 102% 3%, #facfc4, transparent 84%),
+          radial-gradient(ellipse 70% 40% at 100% 72%, #cde8de, transparent 96%),
+          linear-gradient(120deg, #f3f1ff, #fffbed 62%, #eff7ef);
+      }
+    }
+    @media print, (forced-colors: active) {
+      body::before { display: none }
+      .hero .conversation { filter: none }
+    }
     #memberships .plans {min-width:0}
     #memberships dl, #memberships dd {margin:0}
     #memberships dl > div {padding:1.15rem 0;border-bottom:1px solid var(--line)}
