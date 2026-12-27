@@ -19,6 +19,11 @@
     #memberships details {margin-top:1.25rem}
     #memberships summary {font-weight:600;justify-content:space-between;color:var(--teal)}
     #memberships details p {margin-top:.7rem}
+    #healthcare video {display:block;width:100%;height:auto;background:var(--ink);border-radius:16px}
+    #healthcare figure {margin:0;scroll-margin-top:2rem}
+    #healthcare figcaption {color:#385659;font-size:.95rem;line-height:1.55}
+    #healthcare [lang] {font-size:.72em;letter-spacing:0;color:var(--teal)}
+    #healthcare .label.regional {margin-top:1.7rem}
   </style>
 </head>
 <body id="top">
@@ -46,7 +51,7 @@
     <section class="hero wrap" aria-labelledby="headline">
       <div>
         <h1 id="headline">Speech and<br>language AI<br><em>for social good.</em></h1>
-        <p>We build assistive tools for language learners and for people with speech and language disorders. Our goal is to make individual feedback available beyond the clinic and classroom.</p>
+        <p>We build assistive tools for language learners and for people with speech and language disorders. We’re designing every project for use in multiple languages, starting with English and Mandarin prototypes and Dutch lessons in development.</p>
         <a class="button solid" href="#projects">Explore our projects <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
       <img class="conversation" src="conversation.svg" width="650" height="570" alt="Two faces in profile connected by a sound wave">
@@ -63,7 +68,7 @@
         <h2><svg class="spark" aria-hidden="true"><use href="#spark"/></svg>Healthcare</h2>
         <h3>Continuity of care at home</h3>
         <p>For someone with a speech or language disorder, even asking for a drink can take practice. Between visits, how can someone get a helpful cue and show their therapist what worked?</p>
-        <p>Our flagship prototype, <a href="#healthcare">Speech Therapist Agent</a>, connects home practice with follow-up care. <a href="#sylva">SYLVA</a> focuses on finding words after a stroke.</p>
+        <p><a href="#xiaohe-demo">Xiaohe</a> guides practice for adults with dysarthria. <a href="#sylva-demo">SYLVA</a> helps people with aphasia practise finding words after a stroke. We’re also exploring <a href="#wellbeing">mental health support at home</a>.</p>
       </div>
     </section>
 
@@ -116,7 +121,7 @@
     </section>
 
     <section class="wrap section split" aria-labelledby="frisian">
-      <h2 id="frisian">Which languages come next?</h2>
+      <h2 id="frisian">Which languages could NativeCoach add?</h2>
       <div>
         <p><strong>English, Dutch and Mandarin.</strong> We have an English prototype and are developing Dutch exercises. Mandarin could follow. We’ll ask teachers and local speakers to check that each tip helps someone be understood without asking them to lose their accent.</p>
         <p class="regional">We’re also considering German, French, Spanish and Arabic. Requests from learners and the availability of people to review the lessons will guide our choice.</p>
@@ -127,37 +132,45 @@
     </section>
 
     <section class="wrap section" id="healthcare" aria-labelledby="project-title">
-      <p class="label">Healthcare</p>
-      <h2 id="project-title"><svg class="spark" aria-hidden="true"><use href="#spark"/></svg>Speech Therapist Agent</h2>
+      <p class="label">Healthcare &nbsp; / &nbsp; Speech Therapist Agent</p>
+      <h2 id="project-title"><svg class="spark" aria-hidden="true"><use href="#spark"/></svg>Xiaohe <span lang="zh-Hans">小禾</span></h2>
       <article class="flagship" id="agent">
         <div>
-          <figure style="margin-bottom: 1.8rem">
-            <a href="speech-therapist-agent.webp" aria-label="View the full Mandarin practice screen"><img src="speech-therapist-agent.webp" width="2047" height="1151" loading="lazy" alt="The virtual coach invites the speaker to read the Mandarin character 包 (bāo) aloud. Controls offer a spoken example, a text box for questions and a break." style="margin-bottom: 0"></a>
-            <figcaption><strong>Mandarin prototype.</strong> In the first of 12 prompts, the speaker can listen to <span lang="zh-Hans">包</span> (<i>bāo</i>) and say it aloud. They can also type a question or take a break.</figcaption>
+          <figure id="xiaohe-demo">
+            <video controls playsinline preload="none" width="960" height="608" poster="xiaohe-demo.webp" aria-label="Xiaohe Mandarin demonstration" aria-describedby="xiaohe-caption">
+              <source src="xiaohe-demo.mp4" type="video/mp4">
+              <a href="xiaohe-demo.mp4">Open the Xiaohe video</a>
+            </video>
+            <figcaption id="xiaohe-caption"><strong>Mandarin demo, 5 min 59 sec.</strong> Follow a sustained vowel and a word prompt through a review of speech patterns and a practice plan. Scores illustrate the interface only.</figcaption>
           </figure>
-          <p class="label">Hospital collaboration</p>
-          <p>Our founder, Dr. Zhengjun Yue, works with hospitals in Europe and China on speech and communication difficulties. We invite speech therapists and rehabilitation teams to help shape the exercises, the cues people hear at home and the recordings worth reviewing at the next visit.</p>
-          <a class="link" href="mailto:zhengjunyue@cuhk.edu.cn?subject=Speech%20Therapist%20Agent%20hospital%20walkthrough">Arrange a walkthrough for your team <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <p class="label regional">What we saw in the clinic</p>
+          <p>While observing speech therapy at the Eighth Affiliated Hospital, Sun Yat-sen University, we saw how much guidance goes into choosing a single exercise. Xiaohe brings that question home for adults with neurogenic dysarthria, a speech difficulty caused by changes in the nervous system.</p>
+          <a class="link" href="mailto:zhengjunyue@cuhk.edu.cn?subject=Xiaohe%20clinical%20walkthrough">Arrange a walkthrough for your team <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
         <div>
-          <p class="label">How we envision a session</p>
-          <h3>“Could I have some water?”</h3>
-          <p><strong>At the hospital.</strong> A patient chooses an everyday request with their speech and language therapist. The therapist selects the phrase, decides what to listen for and chooses which hints the agent may offer.</p>
-          <p><strong>At home.</strong> The person tries the phrase unaided. For someone with dysarthria, the agent might offer a slower model to follow. For someone with aphasia searching for “water”, it could ask, “What do you drink when you’re thirsty?” The speaker can try again or skip the cue.</p>
-          <p><strong>At the next visit.</strong> With the speaker’s permission, the therapist can replay the two attempts, see which hint was used and correct a missed word in the transcript. Together they choose the next phrase.</p>
-          <p class="status">This prototype is in development. It has not been validated for diagnosis or treatment. <a href="#evidence">See what we plan to test.</a></p>
+          <h3>What should I practise next?</h3>
+          <p><strong>Choose a target.</strong> Xiaohe looks at breathing, voice, resonance, articulation and rhythm. A therapist can review which sounds were unclear and how steadily the speaker held a vowel.</p>
+          <p><strong>Try a cue.</strong> The on-screen coach models a sound. The speaker can follow the pitch trace as they try it, then repeat the task without the example.</p>
+          <p><strong>Try something new.</strong> We’re exploring how Xiaohe could learn from earlier attempts. If a cue helps, the coach could gradually withdraw it and check whether the speaker can use the sound in a new everyday phrase.</p>
+          <details>
+            <summary><span class="closed">How Xiaohe selects an exercise</span><span class="open">Hide technical details</span></summary>
+            <p>Rehabilitation manuals and therapists’ experience inform the practice tasks. Xiaohe compares likely speech sounds at phoneme level and tracks pitch contours, formants and voice stability. These measurements help guide the choice of exercise and the type of feedback.</p>
+            <p>Our next step is to compare exercise choices with therapists’ decisions and test what changes when the agent cannot use prior sessions. Future studies with patients would require separate approvals and consent.</p>
+            <a href="speech-therapist-agent.webp">View a Mandarin word prompt</a>
+          </details>
+          <p class="status">Xiaohe is a prototype. We have yet to test its clinical benefit.</p>
         </div>
       </article>
       <article class="feature" id="sylva">
         <div>
-          <p class="label">One application in post-stroke aphasia</p>
+          <p class="label">Language practice after stroke</p>
           <h3>SYLVA <span lang="zh-Hans">森语</span></h3>
-          <p>What’s happening in the picture? A person might say “she … plate” and pause. SYLVA gives them time to finish. It keeps the pauses and looks at the words for the person, the action and the object.</p>
-          <p>If “washing” is hard to find, a therapist could choose a prompt such as “What is she doing with the plate?” The speaker would see a short practice summary. The therapist could review the recording and see where a cue helped.</p>
+          <p>Who pushed whom? A speaker with aphasia may find the right words but switch the people in the sentence. SYLVA gives them time to describe a picture and keeps pauses in the transcript.</p>
+          <p>The English demo shows how “The boy pushes the girl” leads to a closer look at the picture. The speaker can try again with a hint about who is doing the pushing. The clinician can review the words and pauses behind that suggestion.</p>
           <details>
-            <summary><span class="closed">Exercises and the Semantic Tree</span><span class="open">Hide details</span></summary>
-            <p>SYLVA stands for SYmbolic-neural Language &amp; Verb-Argument Agent. The design includes Semantic Feature Analysis for finding words and Verb Network Strengthening Treatment for linking verbs to people and objects. A Semantic Tree would show which words needed help across sessions.</p>
-            <p>We are evaluating whether the prototype can estimate 27 features of connected speech on the APROCSA scale. These estimates need independent validation.</p>
+            <summary><span class="closed">Practice and the Semantic Tree</span><span class="open">Hide details</span></summary>
+            <p>Verb Network Strengthening Treatment links a verb to the people and objects involved. For word finding, Semantic Feature Analysis invites the speaker to describe what an object does. The Semantic Tree illustrates which responses came independently and which needed a cue.</p>
+            <p>We are testing estimates of 27 connected speech features on the APROCSA scale. Each needs independent validation.</p>
           </details>
           <details id="speech-evidence">
             <summary><span class="closed">How we check the audio</span><span class="open">Hide details</span></summary>
@@ -165,8 +178,27 @@
           </details>
           <a class="link" href="mailto:zhengjunyue@cuhk.edu.cn?subject=SYLVA">Discuss SYLVA <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
-        <a class="screen" href="sylva-picture.webp"><img src="sylva-picture.webp" width="1188" height="1400" alt="SYLVA asks the speaker to describe a person washing a plate. It gives the speaker time to pause and accepts speech or text." loading="lazy"></a>
+        <figure id="sylva-demo">
+          <video controls playsinline preload="none" width="1280" height="720" poster="sylva-practice.webp" aria-label="SYLVA English demonstration" aria-describedby="sylva-caption">
+            <source src="sylva-practice.mp4" type="video/mp4">
+            <a href="sylva-practice.mp4">Open the SYLVA video</a>
+          </video>
+          <figcaption id="sylva-caption"><strong>English demo, 31 sec.</strong> Three picture descriptions lead to separate reports for the speaker and clinician, guided verb practice and a Semantic Tree. The scores are examples and do not establish clinical improvement.</figcaption>
+          <a class="link" href="sylva-picture.webp">Explore a picture prompt <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </figure>
       </article>
+    </section>
+
+    <section class="wrap section split" id="wellbeing" aria-labelledby="wellbeing-title">
+      <div>
+        <p class="label">Future project</p>
+        <h2 id="wellbeing-title">Mental health support at home</h2>
+      </div>
+      <div>
+        <p>How do you put a difficult week into words when you finally sit down with a professional? We’re exploring a multilingual companion that could help people reflect on changes in mood across life stages and prepare for that conversation.</p>
+        <p class="regional">Someone might rehearse a conversation about support with a partner. During pregnancy, they might keep a private record of mood changes and choose what to discuss with their maternity care team.</p>
+        <p class="regional">This is an early concept. It offers no diagnosis, treatment or crisis service. Before testing, we would work with clinicians on privacy, safety and when to involve a professional.</p>
+      </div>
     </section>
 
     <section class="wrap section split" id="evidence" aria-labelledby="evidence-title">
@@ -180,7 +212,7 @@
         <details open>
           <summary>How does our feedback differ?</summary>
           <p><a href="https://www.uitspraaktraining.nl/app">SpreekTour</a> offers listening exercises, animations and feedback. Our question is whether a cue based on the vowel you just pronounced helps you say a new word. <a href="#education">NativeCoach</a> compares the vowel’s quality and duration with a reference and shows a possible movement in 3D.</p>
-          <p><a href="https://www.logoclicks.nl/logoclicks/logoclicks-digitalizing-of-therapy-for-patients-with-aphasia/">Logoclicks</a> lets therapists assign exercises and review progress. With the speaker’s permission, <a href="#healthcare">Speech Therapist Agent</a> would link a hint to the recordings just before and after it. A therapist could then hear which words came independently and check any gaps in the transcript.</p>
+          <p><a href="https://www.logoclicks.nl/logoclicks/logoclicks-digitalizing-of-therapy-for-patients-with-aphasia/">Logoclicks</a> lets therapists assign exercises and review progress. With the speaker’s permission, <a href="#healthcare">Xiaohe</a> would link a hint to the recordings just before and after it. A therapist could then hear which words came independently and check any gaps in the transcript.</p>
         </details>
         <details>
           <summary>What has the research established?</summary>
