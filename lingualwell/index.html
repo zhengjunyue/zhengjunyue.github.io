@@ -8,6 +8,20 @@
   <meta name="theme-color" content="#fffbf3">
   <link rel="icon" href="mark.svg?v=mist-apricot" type="image/svg+xml">
   <link rel="stylesheet" href="site.css?v=project-gallery-2">
+  <style>
+    .innovation-intro {
+      max-width: 62ch;
+      margin-block: 1.25rem clamp(2rem, 3.6vw, 3rem);
+      font-size: clamp(1.2rem, 1.7vw, 1.5rem);
+      line-height: 1.45;
+    }
+    .innovation-intro em { font-family: var(--serif); font-size: 1.12em }
+    #innovation .label { margin-bottom: .6rem }
+    #innovation h3 { margin-top: 0 }
+    #innovation .focus > div { display: flex; flex-direction: column }
+    #innovation .focus .link { margin-top: auto; padding-top: 1.2rem }
+    #innovation .outlook { margin-top: 2rem; font-size: 1rem }
+  </style>
   <script>
     // Keep demo links from earlier decks and bookmarks working.
     (() => {
@@ -107,21 +121,26 @@
       </div>
     </section>
 
-    <section class="wrap section focus" aria-label="Our work in education and healthcare">
-      <div>
-        <h2><svg class="spark" aria-hidden="true"><use href="#spark"/></svg>Education</h2>
-        <h3>Personal feedback beyond class</h3>
-        <p>A learner preparing for a job interview may need more speaking practice than a group class allows. How can they tell what to try next?</p>
-        <p><a href="education.html">NativeCoach</a> combines speech analysis, interactive 3D models and personalised AI coaching. The goal is to help learners speak more clearly while keeping their own voice and accent.</p>
-        <a class="link" href="education.html">Explore NativeCoach <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    <section class="wrap section" id="innovation" aria-labelledby="innovation-title">
+      <h2 id="innovation-title"><svg class="spark" aria-hidden="true"><use href="#spark"/></svg>What makes us different?</h2>
+      <p class="innovation-intro">A pronunciation score can flag a sound you struggled with. We use your recording to explain <em>why</em> and show you <em>what to try next.</em></p>
+      <div class="focus">
+        <div>
+          <p class="label">Education</p>
+          <h3>Same word, different advice</h3>
+          <p>Two learners try to say “sheep”. Both sound like they’re saying “ship”. One learner might need to hold the vowel longer. The other might need to raise their tongue slightly.</p>
+          <p><a href="education.html">NativeCoach</a> analyses each recording to estimate tongue, lip and jaw movements. An interactive 3D model shows what to adjust. We’re also exploring an option to hear the target pronunciation in your own voice, with your permission.</p>
+          <a class="link" href="education.html">Explore NativeCoach <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div>
+          <p class="label">Healthcare</p>
+          <h3>When is it time to give less help?</h3>
+          <p>Someone might find a word with a hint today and say it on their own tomorrow. <a href="healthcare.html#sylva-demo">SYLVA</a> shows which words came independently and which needed a cue, so a therapist can see what helped.</p>
+          <p>With <a href="healthcare.html#xiaohe-demo">Xiaohe</a>, we’re exploring how earlier attempts and responses to prompts could guide the next exercise. As a sound becomes easier, the coach could gradually withdraw hints and ask the speaker to try it in a new phrase.</p>
+          <a class="link" href="healthcare.html">Explore healthcare demos <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
       </div>
-      <div>
-        <h2><svg class="spark" aria-hidden="true"><use href="#spark"/></svg>Healthcare</h2>
-        <h3>Continuity of care at home</h3>
-        <p>For someone with a speech or language disorder, even asking for a drink can take practice. Between visits, how can someone get a helpful cue and show their therapist what worked?</p>
-        <p><a href="healthcare.html#xiaohe-demo">Xiaohe</a> guides practice for adults with dysarthria. <a href="healthcare.html#sylva-demo">SYLVA</a> helps people with aphasia practise finding words after a stroke. We’re also exploring <a href="healthcare.html#wellbeing">mental health support at home</a>.</p>
-        <a class="link" href="healthcare.html">Explore healthcare demos <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-      </div>
+      <p class="outlook">We’re also exploring <a href="healthcare.html#wellbeing">mental health support at home</a>.</p>
     </section>
     <aside class="wrap invitation"><p>Interested in a demo or a pilot?</p><a class="button" href="contact.html">Get in touch <svg aria-hidden="true"><use href="#arrow"/></svg></a></aside>
   </main>
