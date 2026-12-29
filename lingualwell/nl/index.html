@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LingualWell AI — AI voor spraak en taal met sociale impact</title>
+  <meta name="description" content="LingualWell AI ontwikkelt ondersteunende spraak- en taaltechnologie voor onderwijs en zorg. Ontdek NativeCoach, onze plannen voor meertalige abonnementen en thuis oefenen onder begeleiding van een logopedist.">
+  <meta name="theme-color" content="#fffbf3">
+  <link rel="icon" href="../mark.svg?v=mist-apricot" type="image/svg+xml">
+  <link rel="stylesheet" href="../site.css?v=languages-1">
+  <link rel="alternate" hreflang="en" href="../">
+  <link rel="alternate" hreflang="nl" href="./">
+  <script src="../language.js?v=1"></script>
+  <style>
+    .innovation-intro {
+      max-width: 62ch;
+      margin-block: 1.25rem clamp(2rem, 3.6vw, 3rem);
+      font-size: clamp(1.2rem, 1.7vw, 1.5rem);
+      line-height: 1.45;
+    }
+    .innovation-intro em { font-family: var(--serif); font-size: 1.12em }
+    #innovation .label { margin-bottom: .6rem }
+    #innovation h3 { margin-top: 0 }
+    #innovation .focus > div { display: flex; flex-direction: column }
+    #innovation .focus .link { margin-top: auto; padding-top: 1.2rem }
+    #innovation .outlook { margin-top: 2rem; font-size: 1rem }
+  </style>
+  <script>
+    // Keep demo links from earlier decks and bookmarks working.
+    (() => {
+      const routes = {
+        "education": "education.html",
+        "education-title": "education.html",
+        "nativecoach": "education.html",
+        "memberships": "education.html",
+        "membership-title": "education.html",
+        "frisian": "education.html",
+        "healthcare": "healthcare.html",
+        "project-title": "healthcare.html",
+        "agent": "healthcare.html",
+        "xiaohe-demo": "healthcare.html",
+        "xiaohe-caption": "healthcare.html",
+        "sylva": "healthcare.html",
+        "speech-evidence": "healthcare.html",
+        "sylva-demo": "healthcare.html",
+        "sylva-caption": "healthcare.html",
+        "wellbeing": "healthcare.html",
+        "wellbeing-title": "healthcare.html",
+        "services": "services.html",
+        "services-title": "services.html",
+        "evidence": "services.html",
+        "evidence-title": "services.html",
+        "about": "about.html",
+        "about-title": "about.html",
+        "team": "about.html",
+        "team-title": "about.html",
+        "contact": "contact.html",
+        "contact-title": "contact.html"
+      };
+      function followBookmark() {
+        const name = location.hash.slice(1);
+        if (Object.prototype.hasOwnProperty.call(routes, name)) {
+          location.replace(routes[name] + location.search + location.hash);
+        }
+      }
+      followBookmark();
+      addEventListener("hashchange", followBookmark);
+    })();
+  </script>
+</head>
+<body id="top">
+  <svg width="0" height="0" class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="spark" viewBox="0 0 40 40">
+      <path d="M20 2v36M2 20h36M7.3 7.3l25.4 25.4m0-25.4L7.3 32.7" fill="none" stroke="currentColor" stroke-width="4.3"/>
+    </symbol>
+  </svg>
+  <a class="skip" href="#main">Ga naar de inhoud</a>
+  <header class="wrap">
+    <a class="brand" href="./"><img src="../logo.svg?v=mist-apricot" width="260" height="47" alt="LingualWell AI"></a>
+    <nav aria-label="Hoofdnavigatie">
+      <a href="./" aria-current="page">Home</a>
+      <a href="education.html">Onderwijs</a>
+      <a href="healthcare.html">Zorg</a>
+      <a href="services.html">Diensten</a>
+      <a href="about.html">Over ons</a>
+    </nav>
+    <a class="button outline" href="contact.html">Contact <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <div class="languages" role="group" aria-label="Taal kiezen"><a lang="en" title="English" hreflang="en" href="../?lang=en" aria-label="English">EN</a><span lang="nl" title="Nederlands" aria-current="true">NL</span></div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="headline">
+      <div>
+        <h1 id="headline">AI voor spraak<br>en taal met<br><em>sociale impact.</em></h1>
+        <p>We ontwikkelen hulpmiddelen voor mensen die een taal leren en voor mensen met een spraak- of taalstoornis. We ontwerpen ze vanaf het begin voor meerdere talen. Er zijn al prototypes in het Engels en het Mandarijn. Aan de Nederlandse lessen werken we nu.</p>
+        <a class="button solid" href="#projects">Bekijk onze projecten <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <img class="conversation" src="../conversation.svg?v=mist-apricot" width="650" height="570" alt="Twee gezichten in profiel, verbonden door een geluidsgolf">
+    </section>
+
+    <section class="wrap section" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title"><svg class="spark" aria-hidden="true"><use href="#spark"/></svg>Onze projecten</h2>
+      <div class="project-grid">
+        <a class="project-preview" href="education.html" aria-labelledby="native-name">
+          <img src="../nativecoach.svg?v=mist" width="640" height="300" alt="">
+          <p class="label">Onderwijs</p>
+          <h3 id="native-name">NativeCoach <svg aria-hidden="true"><use href="#arrow"/></svg></h3>
+          <p>Hoor het verschil tussen klanken die op elkaar lijken. Bekijk in een 3D-model hoe je je tong, lippen en kaak bij je volgende poging kunt bewegen.</p>
+        </a>
+        <a class="project-preview" href="healthcare.html" aria-labelledby="xiaohe-name">
+          <img src="../agent.svg?v=mist" width="640" height="300" alt="">
+          <p class="label">Zorg</p>
+          <h3 id="xiaohe-name">Xiaohe <span lang="zh-Hans">小禾</span> <svg aria-hidden="true"><use href="#arrow"/></svg></h3>
+          <p>Volwassenen met dysartrie kunnen thuis een voorbeeld beluisteren, het nazeggen en tijdens het spreken zien hoe hun toonhoogte verandert.</p>
+        </a>
+        <a class="project-preview" href="healthcare.html#sylva" aria-labelledby="sylva-name">
+          <img src="../semantic-tree.svg?v=mist" width="640" height="300" alt="">
+          <p class="label">Zorg</p>
+          <h3 id="sylva-name">SYLVA <span lang="zh-Hans">森语</span> <svg aria-hidden="true"><use href="#arrow"/></svg></h3>
+          <p>Mensen met afasie na een beroerte kunnen een afbeelding beschrijven, een hint krijgen als ze een woord zoeken en de zin opnieuw proberen.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="wrap section" id="innovation" aria-labelledby="innovation-title">
+      <h2 id="innovation-title"><svg class="spark" aria-hidden="true"><use href="#spark"/></svg>Wat maakt ons anders?</h2>
+      <p class="innovation-intro">Een uitspraakscore laat zien welke klank je lastig vindt. Met je opname leggen we uit <em>waarom</em> en laten we zien <em>wat je kunt proberen.</em></p>
+      <div class="focus">
+        <div>
+          <p class="label">Onderwijs</p>
+          <h3>Hetzelfde woord, ander advies</h3>
+          <p>Twee mensen willen het Engelse woord ‘sheep’ zeggen. Bij allebei klinkt het als ‘ship’. De een kan de klinker iets langer aanhouden. Voor de ander kan het helpen om de tong iets hoger te houden.</p>
+          <p><a href="education.html">NativeCoach</a> schat op basis van elke opname hoe je tong, lippen en kaak bewegen. Een interactief 3D-model laat zien wat je kunt aanpassen. We onderzoeken ook of je met jouw toestemming de gewenste uitspraak in je eigen stem kunt horen.</p>
+          <a class="link" href="education.html">Ontdek NativeCoach <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div>
+          <p class="label">Zorg</p>
+          <h3>Wanneer kan het met minder hulp?</h3>
+          <p>Een woord dat je vandaag met een hint vindt, zeg je morgen misschien uit jezelf. <a href="healthcare.html#sylva-demo">SYLVA</a> laat zien welke woorden iemand zelfstandig vond en wanneer een hint nodig was. Zo ziet de logopedist wat hielp.</p>
+          <p>Met <a href="healthcare.html#xiaohe-demo">Xiaohe</a> onderzoeken we hoe eerdere pogingen en reacties op aanwijzingen kunnen helpen bij de keuze van de volgende oefening. Zodra een klank makkelijker gaat, kan de coach steeds minder hints geven en de spreker vragen de klank in een nieuwe zin te gebruiken.</p>
+          <a class="link" href="healthcare.html">Bekijk de zorgdemo’s <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <p class="outlook">We verkennen ook de mogelijkheden voor <a href="healthcare.html#wellbeing">mentale ondersteuning thuis</a>.</p>
+    </section>
+    <aside class="wrap invitation"><p>Interesse in een demo of pilot?</p><a class="button" href="contact.html">Contact <svg aria-hidden="true"><use href="#arrow"/></svg></a></aside>
+  </main>
+
+  <footer class="wrap">
+    <a class="brand" href="./"><img src="../logo.svg?v=mist-apricot" width="260" height="47" alt="LingualWell AI"></a>
+    <a href="#top">Terug naar boven <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+</body>
+</html>

@@ -325,3 +325,63 @@ a:focus-visible { outline-offset: 3px }
   nav { font-size: 3.55vw }
   header .outline { font-size: .78rem }
 }
+
+/* Site language selector */
+header.wrap { column-gap: clamp(.85rem, 2vw, 2.2rem) }
+header nav { gap: clamp(.9rem, 2vw, 2.1rem) }
+.languages {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  padding: 3px;
+  background: #fffaf570;
+  border: 1px solid var(--line);
+  border-radius: 2rem;
+  font-size: .82rem;
+  font-weight: 650;
+  letter-spacing: .035em;
+}
+.languages a, .languages span {
+  display: grid;
+  place-items: center;
+  min-width: 2.45rem;
+  min-height: 2.15rem;
+  border-radius: 2rem;
+  text-decoration: none;
+}
+.languages span { color: white; background: var(--indigo) }
+.languages a:hover { background: #fffaf5; color: var(--ink) }
+:lang(nl) main { overflow-wrap: anywhere }
+html[lang=nl] .hero h1 { font-size: clamp(2.4rem, 5.55vw, 5rem) }
+@media (min-width: 761px) and (max-width: 1150px) {
+  header.wrap { column-gap: 1.35vw }
+  header nav { gap: 1.35vw; font-size: .91rem }
+  header .brand { width: clamp(135px, 16vw, 175px) }
+  header .outline { padding-inline: .85em; font-size: .88rem }
+}
+@media (max-width: 950px) {
+  header.wrap { flex-wrap: wrap; padding-block: 1rem .75rem; row-gap: .75rem }
+  header .brand { width: min(36vw, 180px) }
+  header nav { order: 1; width: 100%; gap: .3rem; justify-content: space-between }
+}
+@media (max-width: 760px) {
+  html[lang=nl] .hero h1 { font-size: min(11.45vw, 4.25rem) }
+  header.wrap { column-gap: .55rem }
+  .languages { font-size: .75rem }
+  .languages a, .languages span { min-width: 2.15rem; min-height: 1.95rem }
+  header .outline { padding: .6em .9em; font-size: .85rem }
+  header .outline svg { display: none }
+}
+@media (max-width: 420px) {
+  header .brand { width: 34vw }
+  header .outline { padding-inline: .75em; font-size: clamp(.72rem, 3.2vw, .83rem) }
+  header.wrap { column-gap: .35rem }
+  header nav { font-size: clamp(.73rem, 3.38vw, .9rem) }
+}
+@media (max-width: 340px) {
+  header .brand { width: 31vw }
+  header nav { flex-wrap: wrap }
+}
+@media (forced-colors: active) {
+  .languages span { outline: 2px solid currentColor }
+}
